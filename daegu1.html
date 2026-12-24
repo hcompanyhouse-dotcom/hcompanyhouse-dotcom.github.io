@@ -80,9 +80,9 @@
 
 <style>
 :root{
-  --ink:#292722;
-  --muted:#625e56;
-  --accent:#806348;
+  --ink:#111111;
+  --muted:#151515;
+  --accent:#49301d;
   --line:#ded8ce;
   --paper:#fffefa;
   --soft:#faf7f0;
@@ -106,6 +106,7 @@ body{
   font-family:"Pretendard","Noto Sans KR",
   "Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   font-size:16px;
+  font-weight:500;
   line-height:1.9;
   word-break:keep-all;
   overflow-wrap:break-word;
@@ -173,12 +174,13 @@ main{
   top:4.5%;
   left:3%;
   right:3%;
-  color:#29251f;
+  color:#080808;
   text-align:center;
 }
 
 .hero h1{
   margin:0;
+  color:#080808;
   font-size:clamp(16px,7.25cqw,49px);
   font-weight:800;
   line-height:1.32;
@@ -192,11 +194,12 @@ main{
 
 .hero-region{
   margin:12px 0 0;
-  color:#51483b;
+  color:#111111;
   font-size:clamp(10px,3.15cqw,18px);
-  font-weight:600;
+  font-weight:700;
   line-height:1.7;
   letter-spacing:0;
+  text-shadow:0 1px 3px rgba(255,255,255,.95);
 }
 
 .hero-caption{
@@ -204,10 +207,10 @@ main{
   bottom:3.5%;
   left:3%;
   right:3%;
-  color:#302b24;
+  color:#080808;
   text-align:center;
   font-size:clamp(11px,3.45cqw,20px);
-  font-weight:600;
+  font-weight:700;
   line-height:1.7;
   text-shadow:0 1px 4px rgba(255,255,255,.9);
 }
@@ -226,12 +229,12 @@ main{
   min-height:55px;
   padding:13px 18px;
   background:var(--button);
-  color:#493a29;
+  color:#080808;
   border:1px solid #bba68b;
   border-radius:5px;
   text-align:center;
   font-size:18px;
-  font-weight:750;
+  font-weight:800;
   letter-spacing:.2px;
 }
 
@@ -253,9 +256,9 @@ article{
 
 article h2{
   margin:0 0 30px;
-  color:var(--ink);
+  color:#080808;
   font-size:clamp(21px,5.2vw,30px);
-  font-weight:750;
+  font-weight:800;
   line-height:1.6;
   letter-spacing:-.65px;
 }
@@ -264,14 +267,16 @@ article h3{
   margin:34px 0 14px;
   color:var(--accent);
   font-size:19px;
-  font-weight:700;
+  font-weight:800;
   line-height:1.6;
   letter-spacing:-.3px;
 }
 
 article p{
   margin:0 0 19px;
+  color:#151515;
   font-size:16px;
+  font-weight:500;
   line-height:1.95;
   letter-spacing:-.2px;
 }
@@ -287,8 +292,9 @@ article p:last-child{
 
 .faq-section h2{
   margin:0 0 23px;
+  color:#080808;
   font-size:23px;
-  font-weight:700;
+  font-weight:800;
   line-height:1.6;
   letter-spacing:-.5px;
 }
@@ -304,8 +310,9 @@ article p:last-child{
 .faq-list summary{
   position:relative;
   padding:18px 32px 18px 0;
+  color:#111111;
   font-size:15px;
-  font-weight:700;
+  font-weight:750;
   line-height:1.7;
   cursor:pointer;
   list-style:none;
@@ -320,9 +327,9 @@ article p:last-child{
   position:absolute;
   right:5px;
   top:15px;
-  color:var(--accent);
+  color:#111111;
   font-size:22px;
-  font-weight:500;
+  font-weight:700;
 }
 
 .faq-list details[open] summary::after{
@@ -331,8 +338,9 @@ article p:last-child{
 
 .faq-answer{
   padding:0 8px 20px 0;
-  color:var(--muted);
+  color:#151515;
   font-size:15px;
+  font-weight:500;
   line-height:1.9;
 }
 
@@ -342,7 +350,9 @@ article p:last-child{
 
 .closing p{
   margin:0 0 18px;
+  color:#151515;
   font-size:16px;
+  font-weight:500;
   line-height:1.95;
 }
 
@@ -353,27 +363,30 @@ article p:last-child{
 footer{
   padding:30px 18px;
   background:var(--footer);
-  color:#554a3c;
+  color:#080808;
   border-top:1px solid #ded5c7;
   text-align:center;
 }
 
 .footer-name{
   margin:0 0 14px;
-  color:#30291f;
+  color:#080808;
   font-size:17px;
-  font-weight:750;
+  font-weight:800;
 }
 
 .footer-info{
   margin:0;
+  color:#080808;
   font-size:13px;
+  font-weight:600;
   font-style:normal;
   line-height:2.15;
 }
 
 .footer-info a{
-  color:inherit;
+  color:#080808;
+  font-weight:600;
 }
 
 @media(max-width:600px){
@@ -723,8 +736,6 @@ footer{
 
 </body>
 </html>
-
-
 
 
   
