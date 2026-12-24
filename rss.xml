@@ -1,82 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-<channel>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
 
-<title>H컴퍼니하우스</title>
+    <title>H컴퍼니하우스 공장직영점</title>
 
-<link>https://hcompanyhouse-dotcom.github.io/</link>
+    <link>https://hcompanyhouse-dotcom.github.io/</link>
 
-<description>공장직영 시스템행거 드레스룸 맞춤제작 무료시공 무료설치 사후 A/S 관리 및 무료견적 상담 공식 안내</description>
+    <description>대구 경산 경주 구미 김천 현풍 안동 포항 시스템행거 드레스룸 공장직영 맞춤 제작 무료시공 무료설치 사후 A/S 관리 안내</description>
 
-<language>ko-KR</language>
+    <language>ko-KR</language>
 
-<atom:link href="https://hcompanyhouse-dotcom.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://hcompanyhouse-dotcom.github.io/rss.xml"
+               rel="self"
+               type="application/rss+xml"/>
 
-<item>
+    <item>
+      <title>H컴퍼니하우스 공장직영 시스템행거 드레스룸 맞춤 제작</title>
+      <link>https://hcompanyhouse-dotcom.github.io/</link>
+      <guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/</guid>
+      <description>시스템행거 드레스룸 공장직영 맞춤 제작 무료시공 무료설치 및 사후 A/S 관리 공식 홈페이지</description>
+    </item>
 
-<title>H컴퍼니하우스 시스템행거 드레스룸 맞춤제작</title>
+    <item>
+      <title>시스템행거 월성동 삼정그린코아 아파트 드레스룸 설치 비용부터 무료시공까지 대구 공장직영점 알아보기</title>
+      <link>https://hcompanyhouse-dotcom.github.io/daegu1.html</link>
+      <guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/daegu1.html</guid>
+      <description>대구 시스템행거 드레스룸 맞춤 제작 설치 비용 및 공장직영 무료시공 상담 안내</description>
+    </item>
 
-<link>https://hcompanyhouse-dotcom.github.io/</link>
+    <item>
+      <title>중산동 펜타힐즈 더샵 아파트 시스템행거 설치 오래된 장롱 대신 경산 공장직영 드레스룸 알아보기</title>
+      <link>https://hcompanyhouse-dotcom.github.io/gyeongsan1.html</link>
+      <guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/gyeongsan1.html</guid>
+      <description>경산 시스템행거 드레스룸 오래된 장롱 교체 및 맞춤 수납공간 제작 안내</description>
+    </item>
 
-<guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/</guid>
+    <item>
+      <title>경주 드레스룸 인테리어 용강동 현진에버빌 아파트 실버 프레임 시스템행거 공장직영 무료시공</title>
+      <link>https://hcompanyhouse-dotcom.github.io/gyeongju1.html</link>
+      <guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/gyeongju1.html</guid>
+      <description>경주 실버 프레임 시스템행거와 드레스룸 인테리어 공장직영 맞춤 설치 안내</description>
+    </item>
 
-<description><![CDATA[
+    <item>
+      <title>옥계동 우미린 아파트 늘어나는 옷과 생활용품 정리를 위한 구미 시스템행거 드레스룸 맞춤 제작</title>
+      <link>https://hcompanyhouse-dotcom.github.io/gumi1.html</link>
+      <guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/gumi1.html</guid>
+      <description>구미 가족 의류와 생활용품 수납을 위한 시스템행거 드레스룸 맞춤 제작 안내</description>
+    </item>
 
-<p>안녕하세요. H컴퍼니하우스입니다.</p>
+    <item>
+      <title>율곡동 중흥S클래스 프라디움 아파트 가방과 옷을 한눈에 정리하는 김천 시스템행거 드레스룸 무료시공</title>
+      <link>https://hcompanyhouse-dotcom.github.io/gimcheon1.html</link>
+      <guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/gimcheon1.html</guid>
+      <description>김천 의류와 가방 수납을 위한 시스템행거 드레스룸 공장직영 무료시공 상담 안내</description>
+    </item>
 
-<p>공장직영 시스템행거와 드레스룸 맞춤제작을 통해 고객님의 주거 공간과 생활환경에 어울리는 수납공간을 안내합니다.</p>
+    <item>
+      <title>드레스룸부터 주방 옆 펜트리까지 현풍 테크노폴리스 일동미라주 아파트 시스템행거 공장직영 맞춤 설치</title>
+      <link>https://hcompanyhouse-dotcom.github.io/hyeonpung1.html</link>
+      <guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/hyeonpung1.html</guid>
+      <description>현풍 테크노폴리스 드레스룸 펜트리 수납 선반 시스템행거 공장직영 맞춤 설치 안내</description>
+    </item>
 
-<h2>공장직영 시스템행거 맞춤제작</h2>
+    <item>
+      <title>부부의 옷을 따로 정리할 수 있는 안동 당북동 센트럴자이 아파트 양면 시스템행거 드레스룸 무료시공</title>
+      <link>https://hcompanyhouse-dotcom.github.io/andong1.html</link>
+      <guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/andong1.html</guid>
+      <description>안동 부부의 의류 수납을 위한 양면 시스템행거 드레스룸 맞춤 제작 및 무료시공 상담 안내</description>
+    </item>
 
-<p>아파트, 주택, 빌라, 오피스텔 등 다양한 주거 공간의 구조와 크기를 고려하여 시스템행거 맞춤제작 상담을 진행합니다.</p>
+    <item>
+      <title>장성동 두산위브더제니스 아파트 매일 아침 외출 준비가 즐거워지는 포항 드레스룸 시스템행거 공장직영 맞춤 설치</title>
+      <link>https://hcompanyhouse-dotcom.github.io/pohang1.html</link>
+      <guid isPermaLink="true">https://hcompanyhouse-dotcom.github.io/pohang1.html</guid>
+      <description>포항 화이트 시스템행거와 서랍장을 활용한 드레스룸 공장직영 맞춤 제작 설치 안내</description>
+    </item>
 
-<h2>드레스룸 공간 맞춤설계</h2>
-
-<p>의류의 종류와 수납량, 공간의 높이와 폭, 출입문 위치 등을 고려하여 효율적인 드레스룸 구성을 안내합니다.</p>
-
-<h2>시스템행거 수납공간 구성</h2>
-
-<p>일자형, ㄱ자형, ㄷ자형 시스템행거와 선반, 서랍장, 긴옷 수납공간 등 고객님의 생활방식에 적합한 구성을 상담합니다.</p>
-
-<h2>신축아파트 입주 및 이사 준비</h2>
-
-<p>신축아파트 입주와 이사를 준비하시는 고객님께 공간 활용도를 높일 수 있는 시스템행거 및 드레스룸 맞춤제작 상담을 안내합니다.</p>
-
-<h2>기존 드레스룸 공간 개선</h2>
-
-<p>기존 수납공간이 부족하거나 사용하기 불편한 경우 공간의 구조와 의류 보관 형태를 고려하여 새로운 수납공간을 계획할 수 있습니다.</p>
-
-<h2>무료시공 및 무료설치 안내</h2>
-
-<p>시스템행거 맞춤제작 상담부터 설치까지 진행하며 무료시공 및 무료설치 적용 조건은 견적 상담 과정에서 안내합니다.</p>
-
-<h2>사후 A/S 관리</h2>
-
-<p>설치 이후에도 제품 사용과 관리에 관한 상담을 안내하며 사후 A/S는 제품 및 설치 조건에 따라 진행합니다.</p>
-
-<h2>무료견적 및 제작 진행절차</h2>
-
-<p>1. 설치 희망 지역 및 공간 확인</p>
-<p>2. 드레스룸 사진과 공간 크기 확인</p>
-<p>3. 고객 희망 수납 구성 상담</p>
-<p>4. 맞춤설계 및 무료견적 안내</p>
-<p>5. 제작 및 설치 일정 협의</p>
-<p>6. 시스템행거 시공 및 설치</p>
-<p>7. 설치 상태 확인 및 사후관리 안내</p>
-
-<h2>지역별 시스템행거 드레스룸 상담</h2>
-
-<p>대구 경산 현풍 구미 김천 안동 포항 경주 지역의 시스템행거 맞춤제작 및 드레스룸 설치 상담을 안내합니다.</p>
-
-<h2>H컴퍼니하우스 무료견적 상담</h2>
-
-<p>설치를 희망하시는 공간의 사진과 크기, 지역을 준비하신 후 공식 홈페이지를 통해 무료견적 상담을 이용하실 수 있습니다.</p>
-
-<p><a href="https://hcompanyhouse-dotcom.github.io/">H컴퍼니하우스 공식 홈페이지</a></p>
-
-]]></description>
-
-</item>
-
-</channel>
+  </channel>
 </rss>
