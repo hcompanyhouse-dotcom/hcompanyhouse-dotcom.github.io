@@ -10,6 +10,7 @@
 <meta name="description" content="H컴퍼니하우스 공장직영 시스템행거 드레스룸 맞춤제작. 무료시공 무료설치 사후 A/S 관리 및 무료견적 상담.">
 
 <link rel="canonical" href="https://hcompanyhouse-dotcom.github.io/">
+<link rel="alternate" type="application/rss+xml" title="H컴퍼니하우스 RSS" href="https://hcompanyhouse-dotcom.github.io/rss.xml">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="H컴퍼니하우스">
@@ -116,8 +117,7 @@ body{
   margin:0;
   background:var(--ivory);
   color:var(--ink);
-  font-family:"Pretendard","Noto Sans KR",
-  "Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   font-size:15px;
   line-height:1.8;
   word-break:keep-all;
@@ -455,6 +455,39 @@ p:last-child{
   line-height:1.9;
 }
 
+.region-links{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 14px;
+  margin:18px 0 20px;
+  padding:0;
+  list-style:none;
+  text-align:left;
+}
+
+.region-links li{
+  min-width:0;
+  border-bottom:1px solid var(--line);
+}
+
+.region-links a{
+  display:block;
+  padding:12px 3px;
+  color:#705638;
+  font-size:14px;
+  font-weight:600;
+  line-height:1.65;
+}
+
+.region-links a:hover{
+  text-decoration:underline;
+}
+
+.region-links a:focus-visible{
+  outline:2px solid var(--bronze);
+  outline-offset:2px;
+}
+
 .service-strip{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
@@ -490,510 +523,6 @@ p:last-child{
   line-height:1.5;
 }
 
-@media(max-width:600px){
-
-  body{
-    font-size:14px;
-  }
-
-  header{
-    padding:13px 10px;
-  }
-
-  .brand{
-    font-size:clamp(17px,5vw,24px);
-    letter-spacing:1px;
-  }
-
-  section{
-    padding:35px 19px;
-  }
-
-  h2{
-    margin-bottom:18px;
-    font-size:20px;
-    line-height:1.55;
-  }
-
-  h3{
-    font-size:16px;
-  }
-
-  p{
-    margin-bottom:16px;
-    font-size:14px;
-    line-height:1.85;
-  }
-
-  .hero-content{
-    top:12%;
-    left:4%;
-    right:4%;
-  }
-
-  .hero h1{
-    font-size:clamp(16px,4.5vw,23px);
-    line-height:1.6;
-  }
-
-  .factory-label{
-    margin-bottom:13px;
-    padding:4px 16px;
-    font-size:11px;
-  }
-
-  .hero-line{
-    margin:12px auto;
-  }
-
-  .hero-region{
-    font-size:12px;
-    line-height:1.9;
-  }
-
-  .hero-caption{
-    bottom:4%;
-    left:6%;
-    right:6%;
-    padding:10px 6px;
-  }
-
-  .hero-caption strong{
-    font-size:14px;
-  }
-
-  .hero-caption span{
-    font-size:12px;
-  }
-
-  .opening{
-    font-size:16px;
-  }
-
-  .story-highlight{
-    padding:20px 16px;
-  }
-
-  .story-highlight strong{
-    font-size:17px;
-    line-height:1.65;
-  }
-
-  .factory-box{
-    padding:22px 17px;
-  }
-
-  .factory-box h3{
-    font-size:17px;
-  }
-
-  .living-grid{
-    grid-template-columns:1fr;
-    gap:12px;
-  }
-
-  .living-card{
-    padding:19px 16px;
-  }
-
-  .living-card h3{
-    font-size:16px;
-  }
-
-  .region-box strong{
-    font-size:15px;
-  }
-
-  .service-item strong{
-    font-size:13px;
-  }
-
-  .service-item span{
-    font-size:9px;
-  }
-
-}
-
-@media(max-width:350px){
-
-  .hero-content{
-    top:9%;
-  }
-
-  .hero h1{
-    font-size:15px;
-  }
-
-  .hero-region{
-    font-size:11px;
-  }
-
-  .hero-caption strong{
-    font-size:12px;
-  }
-
-  .hero-caption span{
-    font-size:10px;
-  }
-
-  h2{
-    font-size:18px;
-  }
-
-  section{
-    padding-left:16px;
-    padding-right:16px;
-  }
-
-}
-
-@media(prefers-reduced-motion:reduce){
-
-  html{
-    scroll-behavior:auto;
-  }
-
-}
-</style>
-</head>
-
-<body>
-
-<header>
-
-  <div class="brand">
-    H COMPANY HOUSE
-  </div>
-
-</header>
-
-
-<main>
-
-<div class="hero">
-
-  <img
-    src="./file_000000008d088211aaf2eafc06aa0874.png"
-    alt="검정 프레임과 아이보리 선반 및 서랍장으로 구성된 H컴퍼니하우스 시스템행거 드레스룸 맞춤제작"
-    fetchpriority="high"
-    loading="eager">
-
-  <div class="hero-overlay"
-       aria-hidden="true"></div>
-
-  <div class="hero-content">
-
-    <div class="factory-label">
-      공장직영점
-    </div>
-
-    <h1>H컴퍼니하우스 공식 홈페이지<br>
-      시스템행거 드레스룸<br>
-      맞춤 제작 설치</h1>
-
-    <div class="hero-line"
-         aria-hidden="true"></div>
-
-    <div class="hero-region">
-      대구 · 경산 · 경주 · 구미<br>
-      김천 · 현풍 · 안동 · 포항
-    </div>
-
-  </div>
-
-  <div class="hero-caption">
-
-    <strong>
-      시스템행거 드레스룸 맞춤제작
-    </strong>
-
-    <span>
-      무료시공 · 무료설치 · 사후 A/S 관리
-    </span>
-
-  </div>
-
-</div>
-
-
-<section class="white-section" id="about">
-
-  <div class="container">
-
-    <div class="center">
-
-      <h2>H컴퍼니하우스 공식 홈페이지<br>
-        시스템행거 드레스룸<br>
-        맞춤 제작 설치</h2>
-
-      <div class="short-line"></div>
-
-    </div>
-
-    <p>안녕하세요.</p>
-
-    <p>
-      고객님의 소중한 보금자리에
-      편리하고 아름다운 수납공간을 만들어 드리는
-      시스템행거 드레스룸 공장직영점
-      H컴퍼니하우스입니다.
-    </p>
-
-    <p class="opening">
-      하루에도 몇 번씩 사용하는 옷방,
-      우리 가족의 생활에 조금 더 편리한
-      공간으로 바꿔보는 것은 어떨까요?
-    </p>
-
-    <p>
-      아침마다 입고 싶은 옷을 찾느라
-      서랍을 열어보고 장롱 안을 살펴보다 보면
-      생각보다 많은 시간을 보내게 됩니다.
-    </p>
-
-    <p>
-      깨끗하게 정리했다고 생각했는데
-      며칠 지나지 않아 다시 옷이 쌓이고,
-      계절이 바뀔 때마다 어디에 무엇을
-      넣어두었는지 기억하기 어려울 때도 있습니다.
-    </p>
-
-    <p>
-      가족이 함께 살아가는 집에는
-      저마다 다른 생활 습관이 있습니다.
-      출근할 때 입는 옷이 많은 분도 계시고,
-      아이들의 옷과 가방을 따로 정리해야 하는
-      가정도 있을 것입니다.
-    </p>
-
-    <div class="story-highlight">
-
-      <strong>
-        생활에 맞는 공간,<br>
-        우리 가족을 위한 맞춤 수납.
-      </strong>
-
-      <p>
-        H컴퍼니하우스는 고객님의 공간과
-        수납 습관을 고려하여 필요한 시스템행거
-        구성을 함께 계획합니다.
-      </p>
-
-    </div>
-
-    <p>
-      드레스룸은 단순히 옷을 걸어두는
-      장소만을 의미하지 않습니다.
-      아침을 준비하고 하루를 마무리하면서
-      자연스럽게 사용하는 생활공간입니다.
-    </p>
-
-    <p>
-      자주 사용하는 옷은 손이 닿기 좋은 곳에,
-      가방과 소품은 눈에 잘 보이는 선반에,
-      작은 물건은 서랍장에 정리할 수 있다면
-      매일 반복되는 일상도 조금씩 편리해질 것입니다.
-    </p>
-
-  </div>
-
-</section>
-
-
-<section class="ivory-section" id="factory">
-
-  <div class="container">
-
-    <div class="section-label">
-      CUSTOM DRESS ROOM
-    </div>
-
-    <h2>
-      우리 집의 구조를 이해하는<br>
-      공장직영 맞춤 제작
-    </h2>
-
-    <p>
-      같은 평수의 아파트라도 옷방의 크기와
-      벽면 길이, 창문의 위치는 서로 다를 수 있습니다.
-      기성 가구를 배치하고 나면 애매하게
-      남는 공간이 생기는 이유이기도 합니다.
-    </p>
-
-    <p>
-      시스템행거 맞춤 제작은 이러한 공간의
-      특성을 고려하여 수납 구조를 계획하는
-      것에서 시작합니다.
-    </p>
-
-    <div class="factory-box">
-
-      <h3>
-        공장직영점 H컴퍼니하우스
-      </h3>
-
-      <p>
-        설치 공간의 치수와 구조,
-        프레임 색상 및 선반 구성,
-        필요한 서랍장과 추가 옵션을 확인하여
-        고객님의 생활에 어울리는 시스템행거
-        드레스룸 제작 및 설치를 상담해 드립니다.
-      </p>
-
-    </div>
-
-    <div class="service-strip">
-
-      <div class="service-item">
-
-        <strong>무료시공</strong>
-
-        <span>CONSTRUCTION</span>
-
-      </div>
-
-      <div class="service-item">
-
-        <strong>무료설치</strong>
-
-        <span>INSTALLATION</span>
-
-      </div>
-
-      <div class="service-item">
-
-        <strong>사후 A/S 관리</strong>
-
-        <span>AFTER SERVICE</span>
-
-      </div>
-
-    </div>
-
-    <p>
-      H컴퍼니하우스는 공장직영 맞춤 제작을
-      바탕으로 무료시공과 무료설치를 진행하며,
-      설치 이후에도 사후 A/S 관리를
-      안내해 드립니다.
-    </p>
-
-    <p>
-      한쪽 벽면만 사용할 수 있는 작은 옷방부터
-      두 벽면과 세 벽면을 활용하는 드레스룸까지
-      공간에 맞는 다양한 설치 구조를
-      고려할 수 있습니다.
-    </p>
-
-    <p>
-      옷의 길이와 수납량을 생각하면서
-      선반과 행거의 배치를 계획하고,
-      출입문을 열고 닫는 데 불편함이 없도록
-      이동 공간도 함께 고려하는 것이 중요합니다.
-    </p>
-
-    <div class="region-box">
-
-      <strong>
-        시스템행거 드레스룸 설치 상담 지역
-      </strong>
-
-      <p>
-        대구 · 경산 · 경주 · 구미<br>
-        김천 · 현풍 · 안동 · 포항
-      </p>
-
-      <p>
-        설치 예정 공간의 사진과 대략적인 치수를
-        준비해 주시면 맞춤 제작 상담에
-        도움이 됩니다.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="white-section" id="living">
-
-  <div class="container">
-
-    <h2>
-      새로운 수납공간이 만들어 주는<br>
-      우리 가족의 일상
-    </h2>
-
-    <p>
-      결혼을 준비하면서 처음 마련하는 보금자리,
-      오랫동안 기다려온 새 아파트 입주,
-      익숙했던 집을 조금 더 편리하게 바꾸고 싶은 마음.
-      드레스룸을 알아보시는 이유는
-      고객님마다 다를 것입니다.
-    </p>
-
-    <div class="living-grid">
-
-      <article class="living-card">
-
-        <span class="living-number">01</span>
-
-        <h3>신혼부부의 첫 옷방</h3>
-
-        <p>
-          서로 다른 옷과 소품을 한 공간에서
-          편리하게 정리할 수 있도록
-          두 사람의 생활에 맞는 수납 구성을
-          계획해 보세요.
-        </p>
-
-      </article>
-
-
-      <article class="living-card">
-
-        <span class="living-number">02</span>
-
-        <h3>새 아파트 입주 준비</h3>
-
-        <p>
-          이삿짐이 들어오기 전에 설치 공간을
-          살펴보고 벽면과 바닥 색상에 어울리는
-          시스템행거를 준비해 보세요.
-        </p>
-
-      </article>
-
-
-      <article class="living-card">
-
-        <span class="living-number">03</span>
-
-        <h3>기존 옷방 공간 개선</h3>
-
-        <p>
-          오래된 장롱과 활용하지 못했던
-          벽면을 새롭게 구성하여
-          가족의 생활에 필요한 수납공간을
-          계획해 보세요.
-        </p>
-
-      </article>
-
-    </div>
-
-    <p>
-      고객님께서 직접 우리 집에 어울리는
-      드레스룸을 계획하실 수 있도록
-      설치 구조와 기본 선반 구성,
-      프레임 색상 및 추가 옵션을
-      차례대로 소개해 드리겠습니다.
-    </p>
-
-  </div>
-
-</section>
-<style>
 .layout-grid,
 .option-grid{
   display:grid;
@@ -1114,9 +643,7 @@ p:last-child{
 }
 
 .color-silver{
-  background:linear-gradient(
-    135deg,#92989e,#e5e8eb,#a5aab0
-  );
+  background:linear-gradient(135deg,#92989e,#e5e8eb,#a5aab0);
 }
 
 .color-white{
@@ -1484,1530 +1011,6 @@ p:last-child{
   text-align:center;
 }
 
-@media(max-width:600px){
-
-  .layout-grid,
-  .option-grid{
-    gap:10px;
-  }
-
-  .layout-card,
-  .option-card{
-    padding:17px 10px;
-  }
-
-  .layout-card h3,
-  .option-card h3{
-    font-size:15px;
-  }
-
-  .layout-card p,
-  .option-card p{
-    font-size:12px;
-    line-height:1.75;
-  }
-
-  .option-card svg{
-    height:115px;
-  }
-
-  .color-card{
-    padding:8px;
-  }
-
-  .color-sample{
-    height:65px;
-  }
-
-  .design-point strong{
-    font-size:16px;
-  }
-
-  .estimate-form{
-    padding:19px 12px;
-  }
-
-  .form-group{
-    padding:16px 10px;
-  }
-
-  .form-group legend{
-    font-size:14px;
-  }
-
-  .choice-label{
-    padding:11px 4px;
-    font-size:13px;
-  }
-
-  .option-row select{
-    width:105px;
-    font-size:13px;
-  }
-
-  .estimate-preview textarea{
-    font-size:13px;
-  }
-
-  .copy-button,
-  .kakao-button{
-    font-size:15px;
-  }
-
-}
-
-@media(max-width:350px){
-
-  .estimate-form{
-    padding:15px 9px;
-  }
-
-  .form-group{
-    padding:14px 8px;
-  }
-
-  .option-row select{
-    width:95px;
-  }
-
-  .option-row label{
-    font-size:12px;
-  }
-
-  .choice-label{
-    font-size:12px;
-  }
-
-}
-</style>
-
-
-<section class="ivory-section" id="layout">
-
-  <div class="container">
-
-    <h2>
-      우리 집의 벽면을 활용하는<br>
-      시스템행거 설치 구조
-    </h2>
-
-    <p>
-      방의 크기가 작다고 해서
-      드레스룸을 포기하실 필요는 없습니다.
-      출입문과 창문의 위치,
-      사용할 수 있는 벽면의 길이에 따라
-      다양한 수납 구조를 계획할 수 있습니다.
-    </p>
-
-    <p>
-      우리 집에는 어떤 시스템행거 구조가
-      어울리는지 먼저 살펴보시기 바랍니다.
-    </p>
-
-    <div class="layout-grid">
-
-      <article class="layout-card">
-
-        <svg viewBox="0 0 200 150"
-             role="img"
-             aria-label="1자형 시스템행거 설치 구조">
-
-          <rect x="30" y="30"
-                width="140" height="105"
-                fill="#f7f5ef"
-                stroke="#aaa"
-                stroke-dasharray="5 4"/>
-
-          <rect x="35" y="35"
-                width="130" height="28"
-                fill="#bda583"
-                stroke="#92724e"/>
-
-          <path d="M35 18H165 M35 12V24 M165 12V24"
-                fill="none"
-                stroke="#92724e"/>
-
-          <text x="100" y="13"
-                font-size="12"
-                text-anchor="middle">A</text>
-
-        </svg>
-
-        <h3>1자형</h3>
-
-        <p>
-          한쪽 벽면을 활용하는
-          간결하고 실용적인 수납 구조.
-        </p>
-
-      </article>
-
-
-      <article class="layout-card">
-
-        <svg viewBox="0 0 200 150"
-             role="img"
-             aria-label="ㄱ자형 시스템행거 설치 구조">
-
-          <rect x="30" y="30"
-                width="140" height="105"
-                fill="#faf7f2"
-                stroke="#aaa"
-                stroke-dasharray="5 4"/>
-
-          <path d="M35 35H165V130H137V63H35Z"
-                fill="#b99a72"
-                stroke="#85613d"/>
-
-          <path d="M35 18H165 M35 12V24 M165 12V24
-                   M182 35V130 M176 35H188 M176 130H188"
-                fill="none"
-                stroke="#85613d"/>
-
-          <text x="100" y="13"
-                font-size="12"
-                text-anchor="middle">A</text>
-
-          <text x="190" y="86"
-                font-size="12">B</text>
-
-        </svg>
-
-        <h3>ㄱ자형</h3>
-
-        <p>
-          두 벽면을 연결하여
-          모서리 공간까지 활용하는 구조.
-        </p>
-
-      </article>
-
-
-      <article class="layout-card">
-
-        <svg viewBox="0 0 200 150"
-             role="img"
-             aria-label="ㄴ자형 시스템행거 설치 구조">
-
-          <rect x="30" y="15"
-                width="140" height="105"
-                fill="#f1f5f7"
-                stroke="#aaa"
-                stroke-dasharray="5 4"/>
-
-          <path d="M35 20H63V87H165V115H35Z"
-                fill="#9ba6af"
-                stroke="#657783"/>
-
-          <path d="M35 133H165 M35 127V139 M165 127V139
-                   M18 20V115 M12 20H24 M12 115H24"
-                fill="none"
-                stroke="#657783"/>
-
-          <text x="100" y="147"
-                font-size="12"
-                text-anchor="middle">A</text>
-
-          <text x="5" y="70"
-                font-size="12">B</text>
-
-        </svg>
-
-        <h3>ㄴ자형</h3>
-
-        <p>
-          출입문과 창문의 위치에 맞춰
-          두 벽면을 활용하는 구조.
-        </p>
-
-      </article>
-
-
-      <article class="layout-card">
-
-        <svg viewBox="0 0 200 150"
-             role="img"
-             aria-label="ㄷ자형 시스템행거 설치 구조">
-
-          <rect x="30" y="30"
-                width="140" height="105"
-                fill="#f7f2f5"
-                stroke="#aaa"
-                stroke-dasharray="5 4"/>
-
-          <path d="M35 130V35H165V130H137V63H63V130Z"
-                fill="#b5a0a7"
-                stroke="#896b7a"/>
-
-          <path d="M35 18H165 M35 12V24 M165 12V24
-                   M18 35V130 M12 35H24 M12 130H24
-                   M182 35V130 M176 35H188 M176 130H188"
-                fill="none"
-                stroke="#896b7a"/>
-
-          <text x="100" y="13"
-                font-size="12"
-                text-anchor="middle">A</text>
-
-          <text x="5" y="86"
-                font-size="12">B</text>
-
-          <text x="190" y="86"
-                font-size="12">C</text>
-
-        </svg>
-
-        <h3>ㄷ자형</h3>
-
-        <p>
-          세 벽면을 활용하여
-          넉넉한 수납공간을 계획하는 구조.
-        </p>
-
-      </article>
-
-    </div>
-
-    <div class="measure-note">
-
-      <h3>설치 공간 측정 방법</h3>
-
-      <p>A : 기준 벽면 길이</p>
-
-      <p>B : 두 번째 벽면 길이</p>
-
-      <p>C : 세 번째 벽면 길이</p>
-
-      <p>높이 : 바닥부터 천장까지</p>
-
-      <p>
-        치수는 mm 단위로 측정해 주세요.
-        정확한 제작 치수는 현장 실측을 통해
-        결정됩니다.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="white-section" id="basic">
-
-  <div class="container">
-
-    <h2>
-      매일 사용하는 옷과 소품을 위한<br>
-      기본 3단 선반 구성
-    </h2>
-
-    <p>
-      계절별 의류와 가방,
-      자주 사용하는 생활용품까지
-      물건마다 보관할 자리가 생기면
-      옷방을 정리하는 일도 편리해집니다.
-    </p>
-
-    <div class="basic-card">
-
-      <svg viewBox="0 0 220 250"
-           role="img"
-           aria-label="시스템행거 기본 3단 선반 구성">
-
-        <rect x="28" y="12"
-              width="8" height="225"
-              rx="2" fill="#333"/>
-
-        <rect x="184" y="12"
-              width="8" height="225"
-              rx="2" fill="#333"/>
-
-        <rect x="36" y="35"
-              width="148" height="13"
-              rx="2" fill="#c9ae87"/>
-
-        <rect x="36" y="132"
-              width="148" height="13"
-              rx="2" fill="#c9ae87"/>
-
-        <rect x="36" y="215"
-              width="148" height="13"
-              rx="2" fill="#c9ae87"/>
-
-        <path d="M42 62H178"
-              stroke="#555"
-              stroke-width="5"/>
-
-        <g fill="none"
-           stroke="#777"
-           stroke-width="2">
-
-          <path d="M75 62V72L53 86H97L75 72"/>
-
-          <path d="M110 62V72L88 86H132L110 72"/>
-
-          <path d="M145 62V72L123 86H167L145 72"/>
-
-        </g>
-
-        <rect x="50" y="182"
-              width="58" height="33"
-              rx="3" fill="#ddd2c1"/>
-
-        <rect x="120" y="190"
-              width="48" height="25"
-              rx="3" fill="#b7a58d"/>
-
-      </svg>
-
-      <h3>기본 시스템행거 3단 선반</h3>
-
-      <p>
-        기본 3단 선반을 중심으로
-        고객님의 공간과 의류 수납량을 고려하여
-        세부 구성을 계획합니다.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="ivory-section" id="frame">
-
-  <div class="container">
-
-    <h2>
-      집 안의 분위기와 조화를 이루는<br>
-      프레임 색상 선택
-    </h2>
-
-    <p>
-      벽지와 바닥의 색상,
-      기존에 사용하고 있는 가구의 분위기에 따라
-      어울리는 프레임을 선택해 보세요.
-      같은 설치 구조라도 색상에 따라
-      공간의 느낌은 달라질 수 있습니다.
-    </p>
-
-    <div class="color-grid">
-
-      <div class="color-card">
-
-        <div class="color-sample color-black"></div>
-
-        <strong>검정</strong>
-
-        <small>BLACK</small>
-
-      </div>
-
-      <div class="color-card">
-
-        <div class="color-sample color-silver"></div>
-
-        <strong>실버</strong>
-
-        <small>SILVER</small>
-
-      </div>
-
-      <div class="color-card">
-
-        <div class="color-sample color-white"></div>
-
-        <strong>화이트</strong>
-
-        <small>WHITE</small>
-
-      </div>
-
-    </div>
-
-    <p>
-      선명하고 모던한 검정 프레임,
-      차분하고 깔끔한 실버 프레임,
-      밝고 부드러운 화이트 프레임 중
-      원하는 색상을 선택하실 수 있습니다.
-    </p>
-
-    <p style="font-size:12px;color:var(--muted);">
-      화면의 색상은 실제 제품과 차이가 있을 수 있습니다.
-    </p>
-
-  </div>
-
-</section>
-
-
-<section class="white-section" id="options">
-
-  <div class="container">
-
-    <h2>
-      필요한 수납 기능을 더하는<br>
-      드레스룸 추가 옵션
-    </h2>
-
-    <p>
-      옷을 걸어두는 공간뿐만 아니라
-      양말과 액세서리를 정리할 서랍장,
-      외출하기 전 옷차림을 확인할 전신거울 등
-      생활에 필요한 구성을 선택해 보세요.
-    </p>
-
-    <div class="option-grid">
-
-      <article class="option-card">
-
-        <svg viewBox="0 0 160 160"
-             role="img"
-             aria-label="3단 서랍장">
-
-          <rect x="20" y="20"
-                width="120" height="125"
-                rx="3" fill="#a98d67"/>
-
-          <rect x="25" y="25"
-                width="110" height="35"
-                fill="#e2d3bb"/>
-
-          <rect x="25" y="65"
-                width="110" height="35"
-                fill="#e2d3bb"/>
-
-          <rect x="25" y="105"
-                width="110" height="35"
-                fill="#e2d3bb"/>
-
-          <path d="M65 34H95 M65 74H95 M65 114H95"
-                stroke="#66543e"
-                stroke-width="3"/>
-
-        </svg>
-
-        <h3>3단 서랍장</h3>
-
-        <p>
-          속옷과 양말 및 작은 생활용품을
-          구분하여 정리하는 수납 옵션.
-        </p>
-
-      </article>
-
-
-      <article class="option-card">
-
-        <svg viewBox="0 0 160 160"
-             role="img"
-             aria-label="5단 아일랜드 서랍장">
-
-          <path d="M12 20L38 8H148L122 20Z"
-                fill="#e4d8c5"
-                stroke="#a98d67"/>
-
-          <path d="M122 20L148 8V130L122 145Z"
-                fill="#a98d67"/>
-
-          <rect x="12" y="20"
-                width="110" height="125"
-                fill="#bca586"/>
-
-          <g fill="#e6d9c5">
-
-            <rect x="17" y="25"
-                  width="100" height="21"/>
-
-            <rect x="17" y="49"
-                  width="100" height="21"/>
-
-            <rect x="17" y="73"
-                  width="100" height="21"/>
-
-            <rect x="17" y="97"
-                  width="100" height="21"/>
-
-            <rect x="17" y="121"
-                  width="100" height="19"/>
-
-          </g>
-
-          <path d="M52 32H82 M52 56H82
-                   M52 80H82 M52 104H82 M52 128H82"
-                stroke="#66543e"
-                stroke-width="2"/>
-
-        </svg>
-
-        <h3>5단 아일랜드 서랍장</h3>
-
-        <p>
-          공간의 여유가 있는 드레스룸에
-          추가할 수 있는 독립형 수납 구성.
-        </p>
-
-      </article>
-
-
-      <article class="option-card">
-
-        <svg viewBox="0 0 160 160"
-             role="img"
-             aria-label="전신거울">
-
-          <rect x="40" y="5"
-                width="80" height="150"
-                rx="5" fill="#a98d67"/>
-
-          <rect x="45" y="10"
-                width="70" height="140"
-                rx="3" fill="#dce6e9"/>
-
-          <path d="M50 65L105 15
-                   M50 100L110 45"
-                stroke="#fff"
-                stroke-width="5"
-                opacity=".8"/>
-
-        </svg>
-
-        <h3>전신거울</h3>
-
-        <p>
-          옷을 선택하고 외출을 준비하는
-          일상을 편리하게 만드는 구성.
-        </p>
-
-      </article>
-
-
-      <article class="option-card">
-
-        <svg viewBox="0 0 160 160"
-             role="img"
-             aria-label="드레스룸 조명">
-
-          <rect x="15" y="25"
-                width="130" height="16"
-                rx="2" fill="#bca586"/>
-
-          <rect x="25" y="41"
-                width="110" height="6"
-                rx="2" fill="#e7bd66"/>
-
-          <path d="M30 50L10 135H150L130 50Z"
-                fill="#f8e4a7"
-                opacity=".45"/>
-
-          <path d="M40 55L28 100
-                   M80 55V110
-                   M120 55L132 100"
-                stroke="#dfb85d"
-                stroke-width="3"
-                stroke-linecap="round"/>
-
-        </svg>
-
-        <h3>조명</h3>
-
-        <p>
-          옷과 소품을 살펴보기 편하도록
-          공간의 밝기와 분위기를 더하는 옵션.
-        </p>
-
-      </article>
-
-    </div>
-
-    <div class="design-point">
-
-      <strong>
-        필요한 기능은 더하고<br>
-        불필요한 구성은 줄이는 맞춤 제작.
-      </strong>
-
-      <p>
-        모든 옵션을 선택하지 않으셔도 됩니다.
-        고객님의 생활 습관과 설치 공간,
-        준비하시는 예산에 맞춰
-        필요한 구성을 계획해 보시기 바랍니다.
-      </p>
-
-    </div>
-
-    <p style="font-size:12px;color:var(--muted);">
-      도면은 구성 예시이며 실제 제품 규격과
-      설치 가능 여부는 상담을 통해 확인합니다.
-    </p>
-
-  </div>
-
-</section>
-
-
-<section class="estimate-section" id="estimate">
-
-  <div class="container">
-
-    <div class="estimate-intro">
-
-      <div class="section-label">
-        FREE ESTIMATE
-      </div>
-
-      <h2>
-        H컴퍼니하우스<br>
-        공장직영 맞춤 무료견적
-      </h2>
-
-      <p>
-        고객님께서 원하시는 설치 구조와
-        프레임 색상, 추가 옵션을 선택해 주세요.
-        작성하신 견적 내용을 복사한 후
-        카카오톡 공식채널로 보내주시면 됩니다.
-      </p>
-
-    </div>
-
-    <div class="estimate-panel">
-
-      <div class="estimate-heading">
-
-        시스템행거 드레스룸 무료견적
-
-      </div>
-
-      <form class="estimate-form" id="quoteForm">
-
-        <fieldset class="form-group">
-
-          <legend>01. 주거 형태</legend>
-
-          <div class="choice-grid">
-
-            <label class="choice-item">
-
-              <input type="radio"
-                     name="house"
-                     value="아파트"
-                     checked>
-
-              <span class="choice-label">아파트</span>
-
-            </label>
-
-            <label class="choice-item">
-
-              <input type="radio"
-                     name="house"
-                     value="주택">
-
-              <span class="choice-label">주택</span>
-
-            </label>
-
-          </div>
-
-        </fieldset>
-
-
-        <fieldset class="form-group">
-
-          <legend>02. 설치 구조</legend>
-
-          <div class="choice-grid">
-
-            <label class="choice-item">
-
-              <input type="radio"
-                     name="layout"
-                     value="1자형"
-                     checked>
-
-              <span class="choice-label">
-
-                <svg viewBox="0 0 120 80"
-                     aria-hidden="true">
-
-                  <rect x="10" y="10"
-                        width="100" height="60"
-                        fill="none"
-                        stroke="#aaa"
-                        stroke-dasharray="4 3"/>
-
-                  <rect x="15" y="15"
-                        width="90" height="18"
-                        fill="#bda583"/>
-
-                  <text x="60" y="12"
-                        font-size="10"
-                        text-anchor="middle">A</text>
-
-                </svg>
-
-                1자형
-
-              </span>
-
-            </label>
-
-
-            <label class="choice-item">
-
-              <input type="radio"
-                     name="layout"
-                     value="ㄱ자형">
-
-              <span class="choice-label">
-
-                <svg viewBox="0 0 120 80"
-                     aria-hidden="true">
-
-                  <rect x="10" y="10"
-                        width="100" height="60"
-                        fill="none"
-                        stroke="#aaa"
-                        stroke-dasharray="4 3"/>
-
-                  <path d="M15 15H105V65H87V33H15Z"
-                        fill="#b99a72"/>
-
-                  <text x="60" y="12"
-                        font-size="10"
-                        text-anchor="middle">A</text>
-
-                  <text x="110" y="48"
-                        font-size="10">B</text>
-
-                </svg>
-
-                ㄱ자형
-
-              </span>
-
-            </label>
-
-
-            <label class="choice-item">
-
-              <input type="radio"
-                     name="layout"
-                     value="ㄴ자형">
-
-              <span class="choice-label">
-
-                <svg viewBox="0 0 120 80"
-                     aria-hidden="true">
-
-                  <rect x="10" y="10"
-                        width="100" height="60"
-                        fill="none"
-                        stroke="#aaa"
-                        stroke-dasharray="4 3"/>
-
-                  <path d="M15 15H33V47H105V65H15Z"
-                        fill="#9ba6af"/>
-
-                  <text x="60" y="78"
-                        font-size="10"
-                        text-anchor="middle">A</text>
-
-                  <text x="1" y="40"
-                        font-size="10">B</text>
-
-                </svg>
-
-                ㄴ자형
-
-              </span>
-
-            </label>
-
-
-            <label class="choice-item">
-
-              <input type="radio"
-                     name="layout"
-                     value="ㄷ자형">
-
-              <span class="choice-label">
-
-                <svg viewBox="0 0 120 80"
-                     aria-hidden="true">
-
-                  <rect x="10" y="10"
-                        width="100" height="60"
-                        fill="none"
-                        stroke="#aaa"
-                        stroke-dasharray="4 3"/>
-
-                  <path d="M15 65V15H105V65H87V33H33V65Z"
-                        fill="#b5a0a7"/>
-
-                  <text x="60" y="12"
-                        font-size="10"
-                        text-anchor="middle">A</text>
-
-                  <text x="1" y="40"
-                        font-size="10">B</text>
-
-                  <text x="110" y="40"
-                        font-size="10">C</text>
-
-                </svg>
-
-                ㄷ자형
-
-              </span>
-
-            </label>
-
-          </div>
-
-        </fieldset>
-
-
-        <fieldset class="form-group">
-
-          <legend>03. 설치 공간 치수</legend>
-
-          <p class="form-help">
-            mm 단위로 입력해 주세요.
-            모르는 치수는 비워두셔도 됩니다.
-          </p>
-
-          <div class="dimension-grid">
-
-            <div class="input-field">
-
-              <label for="sizeA">A 벽면 (mm)</label>
-
-              <input type="number"
-                     id="sizeA"
-                     name="sizeA"
-                     min="1"
-                     step="1"
-                     inputmode="numeric"
-                     placeholder="2400">
-
-            </div>
-
-            <div class="input-field" id="fieldB" hidden>
-
-              <label for="sizeB">B 벽면 (mm)</label>
-
-              <input type="number"
-                     id="sizeB"
-                     name="sizeB"
-                     min="1"
-                     step="1"
-                     inputmode="numeric"
-                     placeholder="1800"
-                     disabled>
-
-            </div>
-
-            <div class="input-field" id="fieldC" hidden>
-
-              <label for="sizeC">C 벽면 (mm)</label>
-
-              <input type="number"
-                     id="sizeC"
-                     name="sizeC"
-                     min="1"
-                     step="1"
-                     inputmode="numeric"
-                     placeholder="1800"
-                     disabled>
-
-            </div>
-
-            <div class="input-field">
-
-              <label for="height">천장 높이 (mm)</label>
-
-              <input type="number"
-                     id="height"
-                     name="height"
-                     min="1"
-                     step="1"
-                     inputmode="numeric"
-                     placeholder="2300">
-
-            </div>
-
-          </div>
-
-        </fieldset>
-
-
-        <fieldset class="form-group">
-
-          <legend>04. 프레임 색상</legend>
-
-          <div class="choice-grid three">
-
-            <label class="choice-item">
-
-              <input type="radio"
-                     name="frame"
-                     value="검정"
-                     checked>
-
-              <span class="choice-label">
-
-                <span class="frame-sample color-black"></span>
-
-                검정
-
-              </span>
-
-            </label>
-
-            <label class="choice-item">
-
-              <input type="radio"
-                     name="frame"
-                     value="실버">
-
-              <span class="choice-label">
-
-                <span class="frame-sample color-silver"></span>
-
-                실버
-
-              </span>
-
-            </label>
-
-            <label class="choice-item">
-
-              <input type="radio"
-                     name="frame"
-                     value="화이트">
-
-              <span class="choice-label">
-
-                <span class="frame-sample color-white"></span>
-
-                화이트
-
-              </span>
-
-            </label>
-
-          </div>
-
-        </fieldset>
-
-
-        <fieldset class="form-group">
-
-          <legend>05. 기본 구성</legend>
-
-          <div class="basic-included">
-
-            ✓ 시스템행거 기본 3단 선반 포함
-
-          </div>
-
-        </fieldset>
-
-
-        <fieldset class="form-group">
-
-          <legend>06. 추가 옵션</legend>
-
-          <div class="option-row">
-
-            <label for="drawer3">3단 서랍장</label>
-
-            <select id="drawer3" name="drawer3">
-
-              <option value="0">선택 안 함</option>
-              <option value="1">1개</option>
-              <option value="2">2개</option>
-              <option value="3">3개</option>
-              <option value="4">4개</option>
-              <option value="5">5개</option>
-
-            </select>
-
-          </div>
-
-          <div class="option-row">
-
-            <label for="island5">5단 아일랜드 서랍장</label>
-
-            <select id="island5" name="island5">
-
-              <option value="0">선택 안 함</option>
-              <option value="1">1개</option>
-              <option value="2">2개</option>
-              <option value="3">3개</option>
-
-            </select>
-
-          </div>
-
-          <div class="option-row">
-
-            <label for="mirror">전신거울</label>
-
-            <select id="mirror" name="mirror">
-
-              <option value="0">선택 안 함</option>
-              <option value="1">1개</option>
-              <option value="2">2개</option>
-              <option value="3">3개</option>
-
-            </select>
-
-          </div>
-
-          <div class="option-row">
-
-            <label for="lighting">조명</label>
-
-            <select id="lighting" name="lighting">
-
-              <option value="0">선택 안 함</option>
-              <option value="1">1개</option>
-              <option value="2">2개</option>
-              <option value="3">3개</option>
-              <option value="4">4개</option>
-              <option value="5">5개</option>
-              <option value="상담 후 결정">상담 후 결정</option>
-
-            </select>
-
-          </div>
-
-        </fieldset>
-
-
-        <fieldset class="form-group">
-
-          <legend>07. 설치 지역</legend>
-
-          <div class="input-field">
-
-            <label for="region">지역 선택</label>
-
-            <select id="region" name="region" required>
-
-              <option value="">지역을 선택해 주세요</option>
-              <option value="대구">대구</option>
-              <option value="경산">경산</option>
-              <option value="경주">경주</option>
-              <option value="구미">구미</option>
-              <option value="김천">김천</option>
-              <option value="현풍">현풍</option>
-              <option value="안동">안동</option>
-              <option value="포항">포항</option>
-              <option value="기타 지역">기타 지역</option>
-
-            </select>
-
-          </div>
-
-          <div class="input-field"
-               style="margin-top:12px;">
-
-            <label for="detailRegion">세부 지역</label>
-
-            <input type="text"
-                   id="detailRegion"
-                   name="detailRegion"
-                   maxlength="100"
-                   placeholder="동네명 또는 아파트명">
-
-          </div>
-
-        </fieldset>
-
-
-        <fieldset class="form-group">
-
-          <legend>08. 추가 요청사항</legend>
-
-          <textarea id="memo"
-                    name="memo"
-                    maxlength="1000"
-                    aria-label="추가 요청사항"
-                    placeholder="설치 희망일 또는 요청사항"></textarea>
-
-        </fieldset>
-
-
-        <div class="estimate-preview">
-
-          <h3>
-
-            <label for="quoteSummary">
-              무료견적 신청 내용
-            </label>
-
-          </h3>
-
-          <textarea id="quoteSummary"
-                    readonly
-                    spellcheck="false"></textarea>
-
-        </div>
-
-
-        <div class="quote-buttons">
-
-          <button type="button"
-                  class="copy-button"
-                  id="copyQuote">
-
-            견적내용 복사
-
-          </button>
-
-          <a class="kakao-button"
-             href="https://pf.kakao.com/_xnxdINX/chat"
-             target="_blank"
-             rel="noopener noreferrer">
-
-            카카오톡 1:1 공식채널
-
-          </a>
-
-        </div>
-
-
-        <div class="estimate-status"
-             id="quoteStatus"
-             role="status"
-             aria-live="polite"></div>
-
-        <p class="estimate-notice">
-
-          ① 견적 항목을 작성해 주세요.<br>
-
-          ② 견적내용 복사 버튼을 눌러주세요.<br>
-
-          ③ 카카오톡 공식채널에 붙여 넣어 전송해 주세요.
-
-        </p>
-
-        <p class="estimate-notice">
-
-          설치 공간의 사진도 함께 보내주시면
-          상담에 도움이 됩니다.<br>
-
-          작성하신 내용은 서버에 저장되거나
-          자동 전송되지 않습니다.<br>
-
-          최종 제작 비용은 상담 및 실측 후 안내됩니다.
-
-        </p>
-
-        <noscript>
-
-          <p class="estimate-notice">
-
-            견적내용 자동 복사를 사용하려면
-            브라우저의 자바스크립트 기능을 활성화해 주세요.
-            카카오톡 공식채널을 통한 직접 상담은 가능합니다.
-
-          </p>
-
-        </noscript>
-
-      </form>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<script>
-(function(){
-
-  "use strict";
-
-  const form=document.getElementById("quoteForm");
-
-  const summary=document.getElementById("quoteSummary");
-
-  const status=document.getElementById("quoteStatus");
-
-  const copyButton=document.getElementById("copyQuote");
-
-  if(!form||!summary||!status||!copyButton){
-
-    return;
-
-  }
-
-  function value(name){
-
-    const field=form.elements.namedItem(name);
-
-    return field?field.value:"";
-
-  }
-
-  function dimension(name){
-
-    const size=value(name);
-
-    return size
-      ?size+" mm"
-      :"미측정";
-
-  }
-
-  function option(name){
-
-    const selected=value(name);
-
-    if(!selected||selected==="0"){
-
-      return "선택 안 함";
-
-    }
-
-    if(selected==="상담 후 결정"){
-
-      return selected;
-
-    }
-
-    return selected+"개";
-
-  }
-
-  function updateDimensions(){
-
-    const layout=value("layout");
-
-    const showB=layout!=="1자형";
-
-    const showC=layout==="ㄷ자형";
-
-    document.getElementById("fieldB").hidden=!showB;
-
-    document.getElementById("fieldC").hidden=!showC;
-
-    document.getElementById("sizeB").disabled=!showB;
-
-    document.getElementById("sizeC").disabled=!showC;
-
-  }
-
-  function buildQuote(){
-
-    const layout=value("layout");
-
-    const lines=[
-
-      "[H컴퍼니하우스 무료견적 신청]",
-
-      "",
-
-      "01. 주거 형태 : "+value("house"),
-
-      "02. 설치 구조 : "+layout,
-
-      "",
-
-      "03. 설치 공간 치수",
-
-      "A 벽면 : "+dimension("sizeA")
-
-    ];
-
-    if(layout!=="1자형"){
-
-      lines.push(
-
-        "B 벽면 : "+dimension("sizeB")
-
-      );
-
-    }
-
-    if(layout==="ㄷ자형"){
-
-      lines.push(
-
-        "C 벽면 : "+dimension("sizeC")
-
-      );
-
-    }
-
-    lines.push(
-
-      "천장 높이 : "+dimension("height"),
-
-      "",
-
-      "04. 프레임 색상 : "+value("frame"),
-
-      "05. 기본 3단 선반 : 포함",
-
-      "",
-
-      "06. 추가 옵션",
-
-      "3단 서랍장 : "+option("drawer3"),
-
-      "5단 아일랜드 서랍장 : "+option("island5"),
-
-      "전신거울 : "+option("mirror"),
-
-      "조명 : "+option("lighting"),
-
-      "",
-
-      "07. 설치 지역",
-
-      value("region")||"미선택",
-
-      "세부 지역 : "+
-        (value("detailRegion").trim()||"미입력"),
-
-      "",
-
-      "08. 추가 요청사항",
-
-      value("memo").trim()||"없음",
-
-      "",
-
-      "시스템행거 드레스룸 맞춤 제작 견적을 요청합니다."
-
-    );
-
-    return lines.join("\n");
-
-  }
-
-  function updateSummary(){
-
-    updateDimensions();
-
-    summary.value=buildQuote();
-
-    status.textContent="";
-
-    copyButton.textContent="견적내용 복사";
-
-  }
-
-  function selectQuote(){
-
-    summary.focus();
-
-    summary.select();
-
-    summary.setSelectionRange(
-
-      0,
-
-      summary.value.length
-
-    );
-
-  }
-
-  function fallbackCopy(){
-
-    selectQuote();
-
-    try{
-
-      return document.execCommand("copy");
-
-    }catch(error){
-
-      return false;
-
-    }
-
-  }
-
-  async function copyQuote(){
-
-    updateSummary();
-
-    if(!form.reportValidity()){
-
-      status.textContent=
-        "설치 지역과 입력하신 치수를 확인해 주세요.";
-
-      return;
-
-    }
-
-    let copied=false;
-
-    try{
-
-      if(navigator.clipboard&&window.isSecureContext){
-
-        await navigator.clipboard.writeText(summary.value);
-
-        copied=true;
-
-      }else{
-
-        copied=fallbackCopy();
-
-      }
-
-    }catch(error){
-
-      copied=fallbackCopy();
-
-    }
-
-    if(copied){
-
-      copyButton.textContent="견적내용 복사 완료";
-
-      status.textContent=
-        "복사되었습니다. 아래 카카오톡 공식채널을 눌러 붙여 넣어 주세요.";
-
-    }else{
-
-      selectQuote();
-
-      status.textContent=
-        "자동 복사가 지원되지 않습니다. 위 견적 내용을 길게 눌러 직접 복사해 주세요.";
-
-    }
-
-  }
-
-  form.addEventListener("input",updateSummary);
-
-  form.addEventListener("change",updateSummary);
-
-  form.addEventListener("submit",function(event){
-
-    event.preventDefault();
-
-  });
-
-  copyButton.addEventListener("click",copyQuote);
-
-  updateSummary();
-
-})();
-</script>
-<style>
 .install-grid{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -3273,121 +1276,1451 @@ footer{
 
 @media(max-width:600px){
 
-  .install-grid{
-    gap:10px;
+  body{font-size:14px;}
+  header{padding:13px 10px;}
+
+  .brand{
+    font-size:clamp(17px,5vw,24px);
+    letter-spacing:1px;
   }
 
-  .install-card{
-    padding:19px 12px;
+  section{padding:35px 19px;}
+
+  h2{
+    margin-bottom:18px;
+    font-size:20px;
+    line-height:1.55;
   }
 
-  .install-number{
-    font-size:23px;
+  h3{font-size:16px;}
+
+  p{
+    margin-bottom:16px;
+    font-size:14px;
+    line-height:1.85;
   }
 
-  .install-card h3{
-    font-size:15px;
+  .hero-content{
+    top:12%;
+    left:4%;
+    right:4%;
   }
+
+  .hero h1{
+    font-size:clamp(16px,4.5vw,23px);
+    line-height:1.6;
+  }
+
+  .factory-label{
+    margin-bottom:13px;
+    padding:4px 16px;
+    font-size:11px;
+  }
+
+  .hero-line{margin:12px auto;}
+
+  .hero-region{
+    font-size:12px;
+    line-height:1.9;
+  }
+
+  .hero-caption{
+    bottom:4%;
+    left:6%;
+    right:6%;
+    padding:10px 6px;
+  }
+
+  .hero-caption strong{font-size:14px;}
+  .hero-caption span{font-size:12px;}
+  .opening{font-size:16px;}
+  .story-highlight{padding:20px 16px;}
+
+  .story-highlight strong{
+    font-size:17px;
+    line-height:1.65;
+  }
+
+  .factory-box{padding:22px 17px;}
+  .factory-box h3{font-size:17px;}
+
+  .living-grid{
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+
+  .living-card{padding:19px 16px;}
+  .living-card h3{font-size:16px;}
+  .region-box strong{font-size:15px;}
+  .region-links a{font-size:12px;}
+  .service-item strong{font-size:13px;}
+  .service-item span{font-size:9px;}
+
+  .layout-grid,
+  .option-grid{gap:10px;}
+
+  .layout-card,
+  .option-card{padding:17px 10px;}
+
+  .layout-card h3,
+  .option-card h3{font-size:15px;}
+
+  .layout-card p,
+  .option-card p{
+    font-size:12px;
+    line-height:1.75;
+  }
+
+  .option-card svg{height:115px;}
+  .color-card{padding:8px;}
+  .color-sample{height:65px;}
+  .design-point strong{font-size:16px;}
+  .estimate-form{padding:19px 12px;}
+  .form-group{padding:16px 10px;}
+  .form-group legend{font-size:14px;}
+
+  .choice-label{
+    padding:11px 4px;
+    font-size:13px;
+  }
+
+  .option-row select{
+    width:105px;
+    font-size:13px;
+  }
+
+  .estimate-preview textarea{font-size:13px;}
+
+  .copy-button,
+  .kakao-button{font-size:15px;}
+
+  .install-grid{gap:10px;}
+  .install-card{padding:19px 12px;}
+  .install-number{font-size:23px;}
+  .install-card h3{font-size:15px;}
 
   .install-card p{
     font-size:12px;
     line-height:1.8;
   }
 
-  .service-guide{
-    padding:22px 16px;
-  }
-
-  .service-guide h3{
-    font-size:16px;
-  }
-
-  .service-guide p{
-    font-size:13px;
-  }
-
-  .after-service{
-    padding:23px 17px;
-  }
-
-  .after-service h3{
-    font-size:17px;
-  }
-
-  .after-service p{
-    font-size:13px;
-  }
-
-  .faq-list summary{
-    font-size:14px;
-  }
-
-  .faq-answer{
-    font-size:13px;
-  }
-
-  .closing-point{
-    padding:25px 14px;
-  }
-
-  .closing-point strong{
-    font-size:17px;
-  }
-
-  .closing-point span{
-    font-size:11px;
-  }
-
-  .footer-info{
-    font-size:12px;
-  }
-
-  .footer-name{
-    font-size:14px;
-  }
-
+  .service-guide{padding:22px 16px;}
+  .service-guide h3{font-size:16px;}
+  .service-guide p{font-size:13px;}
+  .after-service{padding:23px 17px;}
+  .after-service h3{font-size:17px;}
+  .after-service p{font-size:13px;}
+  .faq-list summary{font-size:14px;}
+  .faq-answer{font-size:13px;}
+  .closing-point{padding:25px 14px;}
+  .closing-point strong{font-size:17px;}
+  .closing-point span{font-size:11px;}
+  .footer-info{font-size:12px;}
+  .footer-name{font-size:14px;}
 }
 
 @media(max-width:350px){
 
-  .install-grid{
+  .hero-content{top:9%;}
+  .hero h1{font-size:15px;}
+  .hero-region{font-size:11px;}
+  .hero-caption strong{font-size:12px;}
+  .hero-caption span{font-size:10px;}
+  h2{font-size:18px;}
+
+  section{
+    padding-left:16px;
+    padding-right:16px;
+  }
+
+  .region-links{
     grid-template-columns:1fr;
   }
 
-  .closing-point strong{
-    font-size:15px;
-  }
+  .estimate-form{padding:15px 9px;}
+  .form-group{padding:14px 8px;}
+  .option-row select{width:95px;}
+  .option-row label{font-size:12px;}
+  .choice-label{font-size:12px;}
+  .install-grid{grid-template-columns:1fr;}
+  .closing-point strong{font-size:15px;}
+}
 
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
 }
 </style>
+</head>
 
+<body>
 
+<header>
+  <div class="brand">
+    H COMPANY HOUSE
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+
+  <img
+    src="https://hcompanyhouse-dotcom.github.io/file_000000008d088211aaf2eafc06aa0874.png"
+    alt="검정 프레임과 아이보리 선반 및 서랍장으로 구성된 H컴퍼니하우스 시스템행거 드레스룸 맞춤제작"
+    fetchpriority="high"
+    loading="eager">
+
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="hero-content">
+
+    <div class="factory-label">
+      공장직영점
+    </div>
+
+    <h1>H컴퍼니하우스 공식 홈페이지<br>
+      시스템행거 드레스룸<br>
+      맞춤 제작 설치</h1>
+
+    <div class="hero-line" aria-hidden="true"></div>
+
+    <div class="hero-region">
+      대구 · 경산 · 경주 · 구미<br>
+      김천 · 현풍 · 안동 · 포항
+    </div>
+
+  </div>
+
+  <div class="hero-caption">
+
+    <strong>
+      시스템행거 드레스룸 맞춤제작
+    </strong>
+
+    <span>
+      무료시공 · 무료설치 · 사후 A/S 관리
+    </span>
+
+  </div>
+
+</div>
+
+<section class="white-section" id="about">
+
+  <div class="container">
+
+    <div class="center">
+
+      <h2>H컴퍼니하우스 공식 홈페이지<br>
+        시스템행거 드레스룸<br>
+        맞춤 제작 설치</h2>
+
+      <div class="short-line"></div>
+
+    </div>
+
+    <p>안녕하세요.</p>
+
+    <p>
+      고객님의 소중한 보금자리에
+      편리하고 아름다운 수납공간을 만들어 드리는
+      시스템행거 드레스룸 공장직영점
+      H컴퍼니하우스입니다.
+    </p>
+
+    <p class="opening">
+      하루에도 몇 번씩 사용하는 옷방,
+      우리 가족의 생활에 조금 더 편리한
+      공간으로 바꿔보는 것은 어떨까요?
+    </p>
+
+    <p>
+      아침마다 입고 싶은 옷을 찾느라
+      서랍을 열어보고 장롱 안을 살펴보다 보면
+      생각보다 많은 시간을 보내게 됩니다.
+    </p>
+
+    <p>
+      깨끗하게 정리했다고 생각했는데
+      며칠 지나지 않아 다시 옷이 쌓이고,
+      계절이 바뀔 때마다 어디에 무엇을
+      넣어두었는지 기억하기 어려울 때도 있습니다.
+    </p>
+
+    <p>
+      가족이 함께 살아가는 집에는
+      저마다 다른 생활 습관이 있습니다.
+      출근할 때 입는 옷이 많은 분도 계시고,
+      아이들의 옷과 가방을 따로 정리해야 하는
+      가정도 있을 것입니다.
+    </p>
+
+    <div class="story-highlight">
+
+      <strong>
+        생활에 맞는 공간,<br>
+        우리 가족을 위한 맞춤 수납.
+      </strong>
+
+      <p>
+        H컴퍼니하우스는 고객님의 공간과
+        수납 습관을 고려하여 필요한 시스템행거
+        구성을 함께 계획합니다.
+      </p>
+
+    </div>
+
+    <p>
+      드레스룸은 단순히 옷을 걸어두는
+      장소만을 의미하지 않습니다.
+      아침을 준비하고 하루를 마무리하면서
+      자연스럽게 사용하는 생활공간입니다.
+    </p>
+
+    <p>
+      자주 사용하는 옷은 손이 닿기 좋은 곳에,
+      가방과 소품은 눈에 잘 보이는 선반에,
+      작은 물건은 서랍장에 정리할 수 있다면
+      매일 반복되는 일상도 조금씩 편리해질 것입니다.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="ivory-section" id="factory">
+
+  <div class="container">
+
+    <div class="section-label">
+      CUSTOM DRESS ROOM
+    </div>
+
+    <h2>
+      우리 집의 구조를 이해하는<br>
+      공장직영 맞춤 제작
+    </h2>
+
+    <p>
+      같은 평수의 아파트라도 옷방의 크기와
+      벽면 길이, 창문의 위치는 서로 다를 수 있습니다.
+      기성 가구를 배치하고 나면 애매하게
+      남는 공간이 생기는 이유이기도 합니다.
+    </p>
+
+    <p>
+      시스템행거 맞춤 제작은 이러한 공간의
+      특성을 고려하여 수납 구조를 계획하는
+      것에서 시작합니다.
+    </p>
+
+    <div class="factory-box">
+
+      <h3>공장직영점 H컴퍼니하우스</h3>
+
+      <p>
+        설치 공간의 치수와 구조,
+        프레임 색상 및 선반 구성,
+        필요한 서랍장과 추가 옵션을 확인하여
+        고객님의 생활에 어울리는 시스템행거
+        드레스룸 제작 및 설치를 상담해 드립니다.
+      </p>
+
+    </div>
+
+    <div class="service-strip">
+
+      <div class="service-item">
+        <strong>무료시공</strong>
+        <span>CONSTRUCTION</span>
+      </div>
+
+      <div class="service-item">
+        <strong>무료설치</strong>
+        <span>INSTALLATION</span>
+      </div>
+
+      <div class="service-item">
+        <strong>사후 A/S 관리</strong>
+        <span>AFTER SERVICE</span>
+      </div>
+
+    </div>
+
+    <p>
+      H컴퍼니하우스는 공장직영 맞춤 제작을
+      바탕으로 무료시공과 무료설치를 진행하며,
+      설치 이후에도 사후 A/S 관리를
+      안내해 드립니다.
+    </p>
+
+    <p>
+      한쪽 벽면만 사용할 수 있는 작은 옷방부터
+      두 벽면과 세 벽면을 활용하는 드레스룸까지
+      공간에 맞는 다양한 설치 구조를
+      고려할 수 있습니다.
+    </p>
+
+    <p>
+      옷의 길이와 수납량을 생각하면서
+      선반과 행거의 배치를 계획하고,
+      출입문을 열고 닫는 데 불편함이 없도록
+      이동 공간도 함께 고려하는 것이 중요합니다.
+    </p>
+
+    <div class="region-box">
+
+      <strong>
+        시스템행거 드레스룸 설치 상담 지역
+      </strong>
+
+      <p>
+        대구 · 경산 · 경주 · 구미<br>
+        김천 · 현풍 · 안동 · 포항
+      </p>
+
+      <nav aria-label="지역별 시스템행거 드레스룸 설치 안내">
+
+        <ul class="region-links">
+
+          <li>
+            <a href="https://hcompanyhouse-dotcom.github.io/daegu1.html">대구 시스템행거 드레스룸</a>
+          </li>
+
+          <li>
+            <a href="https://hcompanyhouse-dotcom.github.io/gyeongsan1.html">경산 시스템행거 드레스룸</a>
+          </li>
+
+          <li>
+            <a href="https://hcompanyhouse-dotcom.github.io/gyeongju1.html">경주 시스템행거 드레스룸</a>
+          </li>
+
+          <li>
+            <a href="https://hcompanyhouse-dotcom.github.io/gumi1.html">구미 시스템행거 드레스룸</a>
+          </li>
+
+          <li>
+            <a href="https://hcompanyhouse-dotcom.github.io/gimcheon1.html">김천 시스템행거 드레스룸</a>
+          </li>
+
+          <li>
+            <a href="https://hcompanyhouse-dotcom.github.io/hyeonpung1.html">현풍 시스템행거 드레스룸</a>
+          </li>
+
+          <li>
+            <a href="https://hcompanyhouse-dotcom.github.io/andong1.html">안동 시스템행거 드레스룸</a>
+          </li>
+
+          <li>
+            <a href="https://hcompanyhouse-dotcom.github.io/pohang1.html">포항 시스템행거 드레스룸</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+      <p>
+        설치 예정 공간의 사진과 대략적인 치수를
+        준비해 주시면 맞춤 제작 상담에
+        도움이 됩니다.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="white-section" id="living">
+
+  <div class="container">
+
+    <h2>
+      새로운 수납공간이 만들어 주는<br>
+      우리 가족의 일상
+    </h2>
+
+    <p>
+      결혼을 준비하면서 처음 마련하는 보금자리,
+      오랫동안 기다려온 새 아파트 입주,
+      익숙했던 집을 조금 더 편리하게 바꾸고 싶은 마음.
+      드레스룸을 알아보시는 이유는
+      고객님마다 다를 것입니다.
+    </p>
+
+    <div class="living-grid">
+
+      <article class="living-card">
+
+        <span class="living-number">01</span>
+
+        <h3>신혼부부의 첫 옷방</h3>
+
+        <p>
+          서로 다른 옷과 소품을 한 공간에서
+          편리하게 정리할 수 있도록
+          두 사람의 생활에 맞는 수납 구성을
+          계획해 보세요.
+        </p>
+
+      </article>
+
+      <article class="living-card">
+
+        <span class="living-number">02</span>
+
+        <h3>새 아파트 입주 준비</h3>
+
+        <p>
+          이삿짐이 들어오기 전에 설치 공간을
+          살펴보고 벽면과 바닥 색상에 어울리는
+          시스템행거를 준비해 보세요.
+        </p>
+
+      </article>
+
+      <article class="living-card">
+
+        <span class="living-number">03</span>
+
+        <h3>기존 옷방 공간 개선</h3>
+
+        <p>
+          오래된 장롱과 활용하지 못했던
+          벽면을 새롭게 구성하여
+          가족의 생활에 필요한 수납공간을
+          계획해 보세요.
+        </p>
+
+      </article>
+
+    </div>
+
+    <p>
+      고객님께서 직접 우리 집에 어울리는
+      드레스룸을 계획하실 수 있도록
+      설치 구조와 기본 선반 구성,
+      프레임 색상 및 추가 옵션을
+      차례대로 소개해 드리겠습니다.
+    </p>
+
+  </div>
+
+</section>
+<section class="ivory-section" id="layout">
+
+  <div class="container">
+
+    <div class="section-label">
+      SPACE PLANNING
+    </div>
+
+    <h2>
+      우리 집 공간에 어울리는<br>
+      시스템행거 설치 구조
+    </h2>
+
+    <p>
+      드레스룸의 크기와 출입문 위치,
+      창문 및 벽면 구조에 따라
+      시스템행거의 설치 방향을 결정할 수 있습니다.
+      아래 네 가지 기본 구조를 참고해 주세요.
+    </p>
+
+    <div class="layout-grid">
+
+      <article class="layout-card">
+
+        <svg viewBox="0 0 180 140" role="img" aria-label="한쪽 벽면을 사용하는 1자형 시스템행거 배치도">
+          <rect x="10" y="10" width="160" height="120" rx="3" fill="#f6f3ed" stroke="#b5ab9d" stroke-width="2"/>
+          <rect x="20" y="20" width="140" height="30" fill="#c4af90" stroke="#92724e"/>
+          <path d="M55 20V50 M90 20V50 M125 20V50" stroke="#92724e"/>
+          <path d="M25 35H155" stroke="#fff" stroke-width="2"/>
+          <path d="M65 130H115" stroke="#fff" stroke-width="5"/>
+          <text x="90" y="83" text-anchor="middle" font-size="12" fill="#65615b">이동 공간</text>
+        </svg>
+
+        <h3>1자형 시스템행거</h3>
+
+        <p>
+          한쪽 벽면을 활용하는 기본 구조로
+          작은 옷방이나 침실의 여유 공간에
+          적합한 배치입니다.
+        </p>
+
+      </article>
+
+      <article class="layout-card">
+
+        <svg viewBox="0 0 180 140" role="img" aria-label="두 벽면을 연결하는 ㄱ자형 시스템행거 배치도">
+          <rect x="10" y="10" width="160" height="120" rx="3" fill="#f6f3ed" stroke="#b5ab9d" stroke-width="2"/>
+          <path d="M20 20H160V50H50V120H20Z" fill="#b9b0a1" stroke="#82786a"/>
+          <path d="M55 20V50 M90 20V50 M125 20V50 M20 85H50" stroke="#82786a"/>
+          <path d="M35 115V35H155" fill="none" stroke="#fff" stroke-width="2"/>
+          <path d="M65 130H115" stroke="#fff" stroke-width="5"/>
+          <text x="105" y="85" text-anchor="middle" font-size="12" fill="#65615b">이동 공간</text>
+        </svg>
+
+        <h3>ㄱ자형 시스템행거</h3>
+
+        <p>
+          두 벽면을 연결하여 모서리 공간까지
+          활용하고 옷과 가방을 구분하여
+          수납할 수 있는 구조입니다.
+        </p>
+
+      </article>
+
+      <article class="layout-card">
+
+        <svg viewBox="0 0 180 140" role="img" aria-label="반대 방향 두 벽면을 활용하는 ㄴ자형 시스템행거 배치도">
+          <rect x="10" y="10" width="160" height="120" rx="3" fill="#f6f3ed" stroke="#b5ab9d" stroke-width="2"/>
+          <path d="M20 20H160V120H130V50H20Z" fill="#b4c0c8" stroke="#84939e"/>
+          <path d="M55 20V50 M90 20V50 M125 20V50 M130 85H160" stroke="#84939e"/>
+          <path d="M25 35H145V115" fill="none" stroke="#fff" stroke-width="2"/>
+          <path d="M65 130H115" stroke="#fff" stroke-width="5"/>
+          <text x="78" y="85" text-anchor="middle" font-size="12" fill="#65615b">이동 공간</text>
+        </svg>
+
+        <h3>ㄴ자형 시스템행거</h3>
+
+        <p>
+          출입문과 창문 위치를 고려하여
+          반대 방향의 두 벽면을 연결하는
+          맞춤형 설치 구조입니다.
+        </p>
+
+      </article>
+
+      <article class="layout-card">
+
+        <svg viewBox="0 0 180 140" role="img" aria-label="세 벽면을 활용하는 ㄷ자형 시스템행거 배치도">
+          <rect x="10" y="10" width="160" height="120" rx="3" fill="#f6f3ed" stroke="#b5ab9d" stroke-width="2"/>
+          <path d="M20 120V20H160V120H130V50H50V120Z" fill="#c8b6ba" stroke="#99858a"/>
+          <path d="M55 20V50 M90 20V50 M125 20V50 M20 85H50 M130 85H160" stroke="#99858a"/>
+          <path d="M35 115V35H145V115" fill="none" stroke="#fff" stroke-width="2"/>
+          <path d="M65 130H115" stroke="#fff" stroke-width="5"/>
+          <text x="90" y="85" text-anchor="middle" font-size="12" fill="#65615b">이동 공간</text>
+        </svg>
+
+        <h3>ㄷ자형 시스템행거</h3>
+
+        <p>
+          세 벽면을 활용하여 가족의 옷과
+          다양한 생활용품을 체계적으로
+          정리할 수 있는 설치 구조입니다.
+        </p>
+
+      </article>
+
+    </div>
+
+    <div class="measure-note">
+
+      <h3>설치 공간 치수 확인 방법</h3>
+
+      <p>A : 첫 번째 설치 벽면의 전체 길이</p>
+      <p>B : 두 번째 설치 벽면의 전체 길이</p>
+      <p>C : 세 번째 설치 벽면의 전체 길이</p>
+      <p>높이 : 바닥에서 천장까지의 높이</p>
+
+      <p>
+        치수는 밀리미터(mm) 기준으로
+        입력해 주시면 됩니다.
+        정확한 치수를 모르시는 경우
+        대략적인 크기와 공간 사진으로도
+        상담하실 수 있습니다.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="white-section" id="basic">
+
+  <div class="container">
+
+    <div class="section-label">
+      BASIC SYSTEM
+    </div>
+
+    <h2>
+      매일 사용하는 옷방을 위한<br>
+      기본 3단 선반 구성
+    </h2>
+
+    <p>
+      시스템행거를 선택할 때에는
+      옷을 걸어두는 공간뿐 아니라
+      접어서 보관하는 의류와 가방,
+      생활용품의 수납공간도 함께
+      고려하는 것이 좋습니다.
+    </p>
+
+    <div class="basic-card">
+
+      <svg viewBox="0 0 240 220" role="img" aria-label="시스템행거 기본 3단 선반 및 옷걸이 구성 예시">
+
+        <rect x="35" y="15" width="8" height="190" rx="2" fill="#343330"/>
+        <rect x="197" y="15" width="8" height="190" rx="2" fill="#343330"/>
+
+        <rect x="43" y="27" width="154" height="10" rx="1" fill="#c4af90"/>
+        <rect x="43" y="93" width="154" height="10" rx="1" fill="#c4af90"/>
+        <rect x="43" y="175" width="154" height="10" rx="1" fill="#c4af90"/>
+
+        <path d="M50 48H190 M50 115H190" stroke="#777" stroke-width="4"/>
+
+        <g fill="none" stroke="#92724e" stroke-width="2">
+          <path d="M75 48V54L60 65H90L75 54"/>
+          <path d="M115 48V54L100 65H130L115 54"/>
+          <path d="M155 48V54L140 65H170L155 54"/>
+          <path d="M85 115V121L70 132H100L85 121"/>
+          <path d="M135 115V121L120 132H150L135 121"/>
+        </g>
+
+        <path d="M65 66L85 66L91 85H59Z" fill="#c4beb2"/>
+        <path d="M105 66L125 66L131 85H99Z" fill="#bdc5cb"/>
+        <path d="M145 66L165 66L171 85H139Z" fill="#d7c4b5"/>
+
+        <path d="M75 133H95L101 165H69Z" fill="#b5b0a8"/>
+        <path d="M125 133H145L151 165H119Z" fill="#c5b5a4"/>
+
+        <path d="M25 205H215" stroke="#ded8ce" stroke-width="2"/>
+
+      </svg>
+
+      <h3>기본 3단 선반 시스템행거</h3>
+
+      <p>
+        상단과 중간, 하단의 선반 공간을
+        활용하여 의류와 가방, 수납함 등을
+        정리할 수 있습니다.
+        설치 공간과 사용 목적에 따라
+        세부 구성을 상담해 드립니다.
+      </p>
+
+    </div>
+
+    <p>
+      긴 외투가 많은 분과 짧은 셔츠가 많은 분은
+      필요한 행거 높이부터 다를 수 있습니다.
+      고객님의 평소 수납 습관을 고려하여
+      사용하기 편리한 구성을 선택해 보세요.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="ivory-section" id="frame">
+
+  <div class="container">
+
+    <div class="section-label">
+      FRAME COLOR
+    </div>
+
+    <h2>
+      우리 집 인테리어에 맞는<br>
+      프레임 색상 선택
+    </h2>
+
+    <p>
+      벽지와 바닥, 기존 가구의 색상에 따라
+      시스템행거 프레임을 선택하면
+      드레스룸 전체의 분위기를
+      자연스럽게 구성할 수 있습니다.
+    </p>
+
+    <div class="color-grid">
+
+      <article class="color-card">
+
+        <div class="color-sample color-black"></div>
+
+        <strong>블랙</strong>
+        <small>BLACK</small>
+
+      </article>
+
+      <article class="color-card">
+
+        <div class="color-sample color-silver"></div>
+
+        <strong>실버</strong>
+        <small>SILVER</small>
+
+      </article>
+
+      <article class="color-card">
+
+        <div class="color-sample color-white"></div>
+
+        <strong>화이트</strong>
+        <small>WHITE</small>
+
+      </article>
+
+    </div>
+
+    <p>
+      블랙은 차분하고 선명한 분위기를,
+      실버는 깔끔하고 현대적인 느낌을,
+      화이트는 밝고 부드러운 공간을
+      구성하는 데 활용할 수 있습니다.
+    </p>
+
+    <p>
+      화면에 표시되는 색상은
+      실제 제품 및 조명 환경에 따라
+      다르게 보일 수 있습니다.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="white-section" id="options">
+
+  <div class="container">
+
+    <div class="section-label">
+      CUSTOM OPTIONS
+    </div>
+
+    <h2>
+      생활에 필요한 기능을 더하는<br>
+      드레스룸 추가 옵션
+    </h2>
+
+    <p>
+      기본 시스템행거 구성에
+      고객님께서 필요로 하시는
+      수납 및 편의 기능을 추가하여
+      더욱 편리한 공간을 계획할 수 있습니다.
+    </p>
+
+    <div class="option-grid">
+
+      <article class="option-card">
+
+        <svg viewBox="0 0 160 150" role="img" aria-label="3단 서랍장 구성 예시">
+
+          <rect x="25" y="15" width="110" height="120" rx="3" fill="#d7c8b2" stroke="#92724e" stroke-width="2"/>
+
+          <rect x="31" y="22" width="98" height="33" rx="2" fill="#f4efe6" stroke="#bda583"/>
+          <rect x="31" y="59" width="98" height="33" rx="2" fill="#f4efe6" stroke="#bda583"/>
+          <rect x="31" y="96" width="98" height="33" rx="2" fill="#f4efe6" stroke="#bda583"/>
+
+          <path d="M65 38H95 M65 75H95 M65 112H95" stroke="#92724e" stroke-width="3" stroke-linecap="round"/>
+
+        </svg>
+
+        <h3>3단 서랍장</h3>
+
+        <p>
+          속옷과 양말, 작은 의류 및
+          생활 소품을 구분하여
+          보관하기 좋은 수납 옵션입니다.
+        </p>
+
+      </article>
+
+      <article class="option-card">
+
+        <svg viewBox="0 0 160 150" role="img" aria-label="5단 아일랜드 서랍장 구성 예시">
+
+          <rect x="20" y="15" width="120" height="125" rx="3" fill="#d7c8b2" stroke="#92724e" stroke-width="2"/>
+
+          <rect x="15" y="10" width="130" height="12" rx="2" fill="#bda583"/>
+
+          <g fill="#f4efe6" stroke="#bda583">
+            <rect x="26" y="27" width="108" height="19"/>
+            <rect x="26" y="49" width="108" height="19"/>
+            <rect x="26" y="71" width="108" height="19"/>
+            <rect x="26" y="93" width="108" height="19"/>
+            <rect x="26" y="115" width="108" height="19"/>
+          </g>
+
+          <path d="M67 36H93 M67 58H93 M67 80H93 M67 102H93 M67 124H93" stroke="#92724e" stroke-width="2.5" stroke-linecap="round"/>
+
+        </svg>
+
+        <h3>5단 아일랜드</h3>
+
+        <p>
+          드레스룸 중앙의 여유 공간을
+          활용하여 다양한 소품과 의류를
+          정리할 수 있는 수납 옵션입니다.
+        </p>
+
+      </article>
+
+      <article class="option-card">
+
+        <svg viewBox="0 0 160 150" role="img" aria-label="드레스룸 전신거울 예시">
+
+          <rect x="48" y="8" width="64" height="134" rx="4" fill="#bda583"/>
+
+          <rect x="54" y="14" width="52" height="122" rx="2" fill="#dce4e8" stroke="#a5b2b9"/>
+
+          <path d="M60 55L100 20 M60 85L100 50 M60 115L100 80" stroke="#fff" stroke-width="4" opacity=".8"/>
+
+        </svg>
+
+        <h3>전신거울</h3>
+
+        <p>
+          옷을 선택하고 외출을 준비할 때
+          전체적인 옷차림을 확인할 수 있는
+          편의 옵션입니다.
+        </p>
+
+      </article>
+
+      <article class="option-card">
+
+        <svg viewBox="0 0 160 150" role="img" aria-label="시스템행거 추가 조명 구성 예시">
+
+          <rect x="15" y="20" width="130" height="13" rx="2" fill="#bda583"/>
+
+          <rect x="25" y="33" width="110" height="5" rx="2" fill="#fff0b8" stroke="#d4b86c"/>
+
+          <path d="M30 40L10 130H150L130 40Z" fill="#fff0b8" opacity=".35"/>
+
+          <g stroke="#d4b86c" stroke-width="2" stroke-linecap="round">
+            <path d="M40 47L28 75"/>
+            <path d="M65 47L60 82"/>
+            <path d="M95 47L100 82"/>
+            <path d="M120 47L132 75"/>
+          </g>
+
+          <rect x="30" y="105" width="100" height="10" rx="2" fill="#c4af90"/>
+
+        </svg>
+
+        <h3>추가 조명</h3>
+
+        <p>
+          선반과 행거 주변을 밝게 구성하여
+          의류를 확인하고 정리하는 데
+          도움을 주는 추가 옵션입니다.
+        </p>
+
+      </article>
+
+    </div>
+
+    <div class="design-point">
+
+      <strong>
+        필요한 기능만 선택하는<br>
+        우리 집 맞춤 드레스룸
+      </strong>
+
+      <p>
+        모든 옵션을 선택하실 필요는 없습니다.
+        설치 공간과 실제 수납량을 고려하여
+        고객님께 필요한 구성으로
+        견적을 상담해 드립니다.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="estimate-section" id="estimate">
+
+  <div class="container">
+
+    <div class="estimate-intro">
+
+      <div class="section-label">
+        FREE ESTIMATE
+      </div>
+
+      <h2>
+        H컴퍼니하우스<br>
+        시스템행거 드레스룸 무료견적
+      </h2>
+
+      <p>
+        고객님께서 원하시는 설치 구조와
+        프레임 색상, 추가 옵션을 선택해 주세요.
+        작성하신 견적내용을 복사하여
+        카카오톡 1:1 공식채널로 보내주시면
+        상담에 도움이 됩니다.
+      </p>
+
+    </div>
+
+    <div class="estimate-panel">
+
+      <div class="estimate-heading">
+        공장직영점 무료견적 상담 양식
+      </div>
+
+      <form class="estimate-form" id="estimateForm" autocomplete="off">
+
+        <fieldset class="form-group">
+
+          <legend>1. 주거 형태</legend>
+
+          <p class="form-help">
+            시스템행거를 설치하실 주거 형태를 선택해 주세요.
+          </p>
+
+          <div class="choice-grid">
+
+            <label class="choice-item">
+              <input type="radio" name="house" value="아파트">
+              <span class="choice-label">아파트</span>
+            </label>
+
+            <label class="choice-item">
+              <input type="radio" name="house" value="빌라">
+              <span class="choice-label">빌라</span>
+            </label>
+
+            <label class="choice-item">
+              <input type="radio" name="house" value="단독주택">
+              <span class="choice-label">단독주택</span>
+            </label>
+
+            <label class="choice-item">
+              <input type="radio" name="house" value="기타">
+              <span class="choice-label">기타</span>
+            </label>
+
+          </div>
+
+        </fieldset>
+
+        <fieldset class="form-group">
+
+          <legend>2. 시스템행거 설치 구조</legend>
+
+          <p class="form-help">
+            설치 예정 공간에 어울리는 구조를 선택해 주세요.
+          </p>
+
+          <div class="choice-grid">
+
+            <label class="choice-item">
+
+              <input type="radio" name="layout" value="1자형">
+
+              <span class="choice-label">
+
+                <svg viewBox="0 0 100 65" aria-hidden="true">
+                  <rect x="8" y="5" width="84" height="55" rx="2" fill="#fff" stroke="#aaa"/>
+                  <rect x="14" y="11" width="72" height="15" fill="#c4af90" stroke="#92724e"/>
+                </svg>
+
+                1자형
+
+              </span>
+
+            </label>
+
+            <label class="choice-item">
+
+              <input type="radio" name="layout" value="ㄱ자형">
+
+              <span class="choice-label">
+
+                <svg viewBox="0 0 100 65" aria-hidden="true">
+                  <rect x="8" y="5" width="84" height="55" rx="2" fill="#fff" stroke="#aaa"/>
+                  <path d="M14 11H86V26H29V54H14Z" fill="#c4af90" stroke="#92724e"/>
+                </svg>
+
+                ㄱ자형
+
+              </span>
+
+            </label>
+
+            <label class="choice-item">
+
+              <input type="radio" name="layout" value="ㄴ자형">
+
+              <span class="choice-label">
+
+                <svg viewBox="0 0 100 65" aria-hidden="true">
+                  <rect x="8" y="5" width="84" height="55" rx="2" fill="#fff" stroke="#aaa"/>
+                  <path d="M14 11H86V54H71V26H14Z" fill="#c4af90" stroke="#92724e"/>
+                </svg>
+
+                ㄴ자형
+
+              </span>
+
+            </label>
+
+            <label class="choice-item">
+
+              <input type="radio" name="layout" value="ㄷ자형">
+
+              <span class="choice-label">
+
+                <svg viewBox="0 0 100 65" aria-hidden="true">
+                  <rect x="8" y="5" width="84" height="55" rx="2" fill="#fff" stroke="#aaa"/>
+                  <path d="M14 54V11H86V54H71V26H29V54Z" fill="#c4af90" stroke="#92724e"/>
+                </svg>
+
+                ㄷ자형
+
+              </span>
+
+            </label>
+
+          </div>
+
+        </fieldset>
+
+        <fieldset class="form-group">
+
+          <legend>3. 설치 공간 치수</legend>
+
+          <p class="form-help">
+            밀리미터(mm) 기준으로 입력해 주세요.
+            정확한 치수를 모르시면 비워두셔도 됩니다.
+          </p>
+
+          <div class="dimension-grid">
+
+            <div class="input-field" id="dimensionA">
+
+              <label for="sizeA">A 벽면 길이 (mm)</label>
+
+              <input
+                type="number"
+                id="sizeA"
+                name="sizeA"
+                min="1"
+                step="1"
+                inputmode="numeric"
+                placeholder="예: 2400">
+
+            </div>
+
+            <div class="input-field" id="dimensionB">
+
+              <label for="sizeB">B 벽면 길이 (mm)</label>
+
+              <input
+                type="number"
+                id="sizeB"
+                name="sizeB"
+                min="1"
+                step="1"
+                inputmode="numeric"
+                placeholder="예: 1800">
+
+            </div>
+
+            <div class="input-field" id="dimensionC">
+
+              <label for="sizeC">C 벽면 길이 (mm)</label>
+
+              <input
+                type="number"
+                id="sizeC"
+                name="sizeC"
+                min="1"
+                step="1"
+                inputmode="numeric"
+                placeholder="예: 2100">
+
+            </div>
+
+            <div class="input-field">
+
+              <label for="sizeHeight">천장 높이 (mm)</label>
+
+              <input
+                type="number"
+                id="sizeHeight"
+                name="sizeHeight"
+                min="1"
+                step="1"
+                inputmode="numeric"
+                placeholder="예: 2300">
+
+            </div>
+
+          </div>
+
+        </fieldset>
+
+        <fieldset class="form-group">
+
+          <legend>4. 프레임 색상</legend>
+
+          <div class="choice-grid three">
+
+            <label class="choice-item">
+
+              <input type="radio" name="frame" value="블랙">
+
+              <span class="choice-label">
+
+                <span class="frame-sample color-black"></span>
+
+                블랙
+
+              </span>
+
+            </label>
+
+            <label class="choice-item">
+
+              <input type="radio" name="frame" value="실버">
+
+              <span class="choice-label">
+
+                <span class="frame-sample color-silver"></span>
+
+                실버
+
+              </span>
+
+            </label>
+
+            <label class="choice-item">
+
+              <input type="radio" name="frame" value="화이트">
+
+              <span class="choice-label">
+
+                <span class="frame-sample color-white"></span>
+
+                화이트
+
+              </span>
+
+            </label>
+
+          </div>
+
+        </fieldset>
+
+        <fieldset class="form-group">
+
+          <legend>5. 기본 선반 구성</legend>
+
+          <div class="basic-included">
+            기본 3단 선반 시스템행거 구성
+          </div>
+
+          <input
+            type="hidden"
+            name="basic"
+            value="기본 3단 선반">
+
+          <p class="form-help" style="margin:10px 0 0;">
+            세부 선반 배치와 행거 높이는
+            설치 공간에 맞춰 상담해 드립니다.
+          </p>
+
+        </fieldset>
+
+        <fieldset class="form-group">
+
+          <legend>6. 추가 옵션 선택</legend>
+
+          <p class="form-help">
+            필요하신 추가 옵션의 수량을 선택해 주세요.
+          </p>
+
+          <div class="option-row">
+
+            <label for="drawer">3단 서랍장</label>
+
+            <select id="drawer" name="drawer">
+              <option value="0">선택 안 함</option>
+              <option value="1">1개</option>
+              <option value="2">2개</option>
+              <option value="3">3개</option>
+              <option value="4">4개</option>
+              <option value="상담">별도 상담</option>
+            </select>
+
+          </div>
+
+          <div class="option-row">
+
+            <label for="island">5단 아일랜드</label>
+
+            <select id="island" name="island">
+              <option value="0">선택 안 함</option>
+              <option value="1">1개</option>
+              <option value="2">2개</option>
+              <option value="상담">별도 상담</option>
+            </select>
+
+          </div>
+
+          <div class="option-row">
+
+            <label for="mirror">전신거울</label>
+
+            <select id="mirror" name="mirror">
+              <option value="0">선택 안 함</option>
+              <option value="1">1개</option>
+              <option value="2">2개</option>
+              <option value="상담">별도 상담</option>
+            </select>
+
+          </div>
+
+          <div class="option-row">
+
+            <label for="lighting">추가 조명</label>
+
+            <select id="lighting" name="lighting">
+              <option value="0">선택 안 함</option>
+              <option value="1">1개</option>
+              <option value="2">2개</option>
+              <option value="3">3개</option>
+              <option value="4">4개</option>
+              <option value="상담">별도 상담</option>
+            </select>
+
+          </div>
+
+        </fieldset>
+
+        <fieldset class="form-group">
+
+          <legend>7. 설치 지역</legend>
+
+          <div class="input-field">
+
+            <label for="region">지역 선택</label>
+
+            <select id="region" name="region">
+              <option value="">설치 지역을 선택해 주세요</option>
+              <option value="대구">대구</option>
+              <option value="경산">경산</option>
+              <option value="경주">경주</option>
+              <option value="구미">구미</option>
+              <option value="김천">김천</option>
+              <option value="현풍">현풍</option>
+              <option value="안동">안동</option>
+              <option value="포항">포항</option>
+              <option value="기타 지역">기타 지역</option>
+            </select>
+
+          </div>
+
+        </fieldset>
+
+        <fieldset class="form-group">
+
+          <legend>8. 기타 요청사항</legend>
+
+          <div class="input-field">
+
+            <label for="memo">설치 관련 요청사항</label>
+
+            <textarea
+              id="memo"
+              name="memo"
+              rows="5"
+              maxlength="1500"
+              placeholder="아파트명, 설치 희망일, 공간 구조 및 추가 상담 내용을 자유롭게 작성해 주세요."></textarea>
+
+          </div>
+
+        </fieldset>
+
+        <div class="estimate-preview">
+
+          <h3>고객님 무료견적 상담내용</h3>
+
+          <textarea
+            id="quoteText"
+            aria-label="작성된 무료견적 상담내용"
+            rows="18"
+            readonly>H컴퍼니하우스 무료견적 상담
+
+1. 주거 형태:
+2. 설치 구조:
+3. 설치 공간 치수:
+4. 프레임 색상:
+5. 기본 선반: 기본 3단 선반
+6. 추가 옵션:
+7. 설치 지역:
+8. 기타 요청사항:</textarea>
+
+        </div>
+
+        <div class="quote-buttons">
+
+          <button
+            type="button"
+            class="copy-button"
+            id="copyQuote">
+            무료견적 내용 복사하기
+          </button>
+
+          <a
+            class="kakao-button"
+            href="https://pf.kakao.com/_xnxdINX/chat"
+            target="_blank"
+            rel="noopener noreferrer">
+            카카오톡 1:1 공식채널 상담
+          </a>
+
+        </div>
+
+        <p
+          class="estimate-status"
+          id="copyStatus"
+          role="status"
+          aria-live="polite"></p>
+
+        <p class="estimate-notice">
+          견적내용 복사하기 버튼을 누르신 후
+          카카오톡 1:1 공식채널 상담으로 이동하여
+          복사한 내용을 붙여넣고 전송해 주세요.
+        </p>
+
+        <p class="estimate-notice">
+          작성하신 견적내용은 홈페이지 서버에
+          자동으로 저장되거나 전송되지 않습니다.
+          카카오톡에서 직접 전송해 주셔야 합니다.
+        </p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
 <section class="white-section" id="installation">
 
   <div class="container">
 
     <div class="section-label">
-      CUSTOM MADE SYSTEM HANGER
+      INSTALLATION PROCESS
     </div>
 
     <h2>
-      상담부터 맞춤 제작과 설치까지<br>
-      하나씩 완성하는 우리 집 드레스룸
+      무료견적 상담부터<br>
+      맞춤 제작 및 설치까지
     </h2>
 
     <p>
-      처음 시스템행거를 알아보시는 고객님이라면
-      어떤 구조를 선택해야 할지,
-      설치 비용은 어떻게 결정되는지
-      궁금한 부분이 많으실 것입니다.
-    </p>
-
-    <p>
-      처음부터 모든 치수와 구성을
-      정확하게 결정하실 필요는 없습니다.
-      고객님의 생활에 필요한 수납공간과
-      설치 환경을 살펴보면서
-      하나씩 준비하시면 됩니다.
+      처음 시스템행거를 알아보시는 고객님도
+      어렵지 않게 상담하실 수 있도록
+      제작 및 설치 과정을 안내해 드립니다.
     </p>
 
     <div class="install-grid">
@@ -3399,29 +2732,26 @@ footer{
         <h3>무료견적 상담</h3>
 
         <p>
-          주거 형태와 설치 예정 지역,
-          희망하시는 시스템행거 구조,
-          프레임 색상 및 추가 옵션을
-          확인합니다.
+          설치 지역과 공간의 치수,
+          원하시는 시스템행거 구조 및
+          추가 옵션을 확인합니다.
         </p>
 
       </article>
-
 
       <article class="install-card">
 
         <span class="install-number">02</span>
 
-        <h3>설치 공간 실측</h3>
+        <h3>공간 및 구성 확인</h3>
 
         <p>
-          벽면의 길이와 천장 높이,
-          출입문과 창문의 위치를 확인하여
-          제작에 필요한 치수를 측정합니다.
+          벽면 길이와 천장 높이,
+          출입문 위치 및 수납 목적에 맞춰
+          세부 제작 구성을 상담합니다.
         </p>
 
       </article>
-
 
       <article class="install-card">
 
@@ -3430,24 +2760,23 @@ footer{
         <h3>공장직영 맞춤 제작</h3>
 
         <p>
-          고객님과 협의한 설치 구조와
-          프레임 색상 및 수납 구성에 맞춰
-          시스템행거를 제작합니다.
+          고객님과 상담한 설치 구조와
+          프레임 색상, 선반 및 추가 옵션을
+          바탕으로 제작을 진행합니다.
         </p>
 
       </article>
-
 
       <article class="install-card">
 
         <span class="install-number">04</span>
 
-        <h3>무료시공 및 설치</h3>
+        <h3>무료시공 및 무료설치</h3>
 
         <p>
-          협의된 일정에 맞춰 방문하여
-          맞춤 제작된 시스템행거를 설치하고
-          완성된 수납공간을 확인합니다.
+          협의된 일정에 맞춰 설치를 진행하고
+          시스템행거의 전체적인 구성과
+          사용 상태를 확인합니다.
         </p>
 
       </article>
@@ -3456,116 +2785,66 @@ footer{
 
     <div class="service-guide">
 
-      <h3>
-        설치를 준비하시는 고객님께
-      </h3>
+      <h3>설치 상담 전 준비해 주세요.</h3>
 
       <p>
-        새 아파트 입주를 준비하고 계시다면
-        입주 예정일과 다른 인테리어 공사 일정을
-        미리 알려주시면 좋습니다.
+        드레스룸 전체 사진과 설치 예정 벽면의
+        대략적인 길이를 준비해 주시면
+        공간의 구조를 이해하는 데 도움이 됩니다.
       </p>
 
       <p>
-        기존에 사용하시던 옷방을 새롭게
-        꾸미실 계획이라면 현재 가구의 배치와
-        설치 예정 공간의 사진을 준비해 주세요.
+        신축 아파트 입주를 준비하고 계신다면
+        설치 희망일과 이사 예정일도 함께
+        알려주시기 바랍니다.
       </p>
 
       <p>
-        고객님의 일정과 현장 환경을 고려하여
-        맞춤 제작 및 설치에 필요한 사항을
-        상담해 드리겠습니다.
+        기존 가구의 이동이나 철거가 필요한 경우에는
+        상담 과정에서 미리 말씀해 주세요.
       </p>
 
     </div>
-
-    <p>
-      H컴퍼니하우스는 공장직영 시스템행거
-      드레스룸 맞춤 제작을 바탕으로
-      무료시공과 무료설치를 진행합니다.
-    </p>
-
-    <p>
-      제작 비용과 추가 옵션,
-      현장 조건에 따른 세부 사항은
-      무료견적 상담을 통해 확인하실 수 있습니다.
-    </p>
-
-  </div>
-
-</section>
-
-
-<section class="ivory-section" id="after-service">
-
-  <div class="container">
-
-    <div class="section-label">
-      AFTER SERVICE
-    </div>
-
-    <h2>
-      설치가 끝난 이후에도<br>
-      소중한 생활공간을 생각합니다
-    </h2>
-
-    <p>
-      드레스룸은 한 번 설치하고
-      잠시 사용하는 공간이 아닙니다.
-      계절이 바뀌고 가족의 생활이 달라지면서
-      오랫동안 함께 사용하는 수납공간입니다.
-    </p>
-
-    <p>
-      처음 설치했을 때의 만족스러운 마음이
-      오래 이어질 수 있도록
-      사용 중 궁금한 사항이나
-      점검이 필요한 부분도 상담해 드립니다.
-    </p>
 
     <div class="after-service">
 
-      <h3>
-        H컴퍼니하우스 사후 A/S 관리
-      </h3>
+      <h3>설치 이후에도 사후 A/S 관리</h3>
 
       <p>
-        시스템행거 설치 이후 사용 중 발생하는
-        불편 사항이나 제품 점검에 관한 문의는
-        전화 또는 카카오톡 공식채널을 통해
-        상담하실 수 있습니다.
+        시스템행거는 고객님과 가족이
+        일상에서 지속적으로 사용하는
+        생활 속 수납시설입니다.
       </p>
 
       <p>
-        A/S 적용 범위와 처리 방법은
-        제품 상태 및 문의 내용을 확인한 후
-        안내해 드립니다.
+        H컴퍼니하우스는 설치 이후에도
+        사용 중 궁금하신 사항이나
+        점검이 필요한 부분에 대하여
+        사후 A/S 상담을 안내해 드립니다.
+      </p>
+
+      <p>
+        설치 당시의 정보와 현재 상태를
+        카카오톡 1:1 공식채널로 알려주시면
+        확인 및 상담에 도움이 됩니다.
       </p>
 
     </div>
-
-    <p>
-      고객님께서 매일 사용하는 공간인 만큼
-      맞춤 제작과 설치뿐만 아니라
-      설치 이후의 관리도 중요하게 생각합니다.
-    </p>
 
   </div>
 
 </section>
 
-
-<section class="white-section" id="faq">
+<section class="ivory-section" id="faq">
 
   <div class="container">
 
     <div class="section-label">
-      QUESTIONS &amp; ANSWERS
+      FREQUENTLY ASKED QUESTIONS
     </div>
 
     <h2>
-      시스템행거 드레스룸 설치<br>
+      시스템행거 드레스룸<br>
       자주 묻는 질문
     </h2>
 
@@ -3574,148 +2853,130 @@ footer{
       <details>
 
         <summary>
-          설치 공간의 치수를 몰라도 상담할 수 있나요?
+          시스템행거 무료견적은 어떻게 신청하나요?
         </summary>
 
         <div class="faq-answer">
-          네. 설치 예정 공간의 사진과
-          대략적인 구조만으로도 상담할 수 있습니다.
-          정확한 제작 치수는 현장 실측을 통해
-          확인합니다.
+          홈페이지 무료견적 양식에 설치 구조와
+          치수, 프레임 색상 및 추가 옵션을 작성한 후
+          견적내용을 복사하여 카카오톡 1:1 공식채널로
+          보내주시면 됩니다.
         </div>
 
       </details>
 
-
       <details>
 
         <summary>
-          작은 방에도 시스템행거 설치가 가능한가요?
+          정확한 설치 공간 치수를 몰라도 상담할 수 있나요?
         </summary>
 
         <div class="faq-answer">
-          벽면의 길이와 출입문 위치에 따라
-          1자형 또는 두 벽면을 활용하는 구조 등
-          공간에 적합한 구성을 상담할 수 있습니다.
-          실제 설치 가능 여부는 현장 조건을
-          확인한 후 안내합니다.
+          네. 설치 예정 공간의 사진과 대략적인
+          벽면 길이만으로도 초기 상담이 가능합니다.
+          최종 제작에 필요한 치수는 별도로 확인해야 합니다.
         </div>
 
       </details>
 
-
       <details>
 
         <summary>
-          프레임 색상은 선택할 수 있나요?
+          작은 옷방에도 시스템행거 설치가 가능한가요?
         </summary>
 
         <div class="faq-answer">
-          검정, 실버, 화이트 프레임 중
-          고객님의 드레스룸 분위기와
-          어울리는 색상을 선택하실 수 있습니다.
+          공간의 크기와 벽면 구조에 따라
+          1자형 또는 다양한 맞춤 설치 구성을
+          상담하실 수 있습니다.
         </div>
 
       </details>
 
+      <details>
+
+        <summary>
+          프레임 색상은 어떤 종류가 있나요?
+        </summary>
+
+        <div class="faq-answer">
+          블랙, 실버, 화이트 프레임을 선택하실 수 있으며
+          기존 인테리어와 고객님의 선호에 맞춰
+          상담해 드립니다.
+        </div>
+
+      </details>
 
       <details>
 
         <summary>
-          서랍장과 전신거울도 추가할 수 있나요?
+          기본 선반 외에 서랍장도 추가할 수 있나요?
         </summary>
 
         <div class="faq-answer">
-          기본 3단 선반 외에
-          3단 서랍장, 5단 아일랜드 서랍장,
-          전신거울 및 조명 등의 추가 옵션을
+          기본 3단 선반 구성 외에
+          3단 서랍장, 5단 아일랜드,
+          전신거울 및 추가 조명을
           선택하여 상담하실 수 있습니다.
         </div>
 
       </details>
 
-
       <details>
 
         <summary>
-          시공과 설치 비용은 무료인가요?
+          시스템행거 설치 비용은 어떻게 결정되나요?
         </summary>
 
         <div class="faq-answer">
-          H컴퍼니하우스는 공장직영 맞춤 제작을
-          바탕으로 무료시공과 무료설치를 진행합니다.
-          제품 제작 비용과 추가 옵션,
-          현장 조건에 따른 세부 사항은
-          견적 상담을 통해 안내합니다.
+          설치 공간의 치수와 구조,
+          프레임 및 선반 구성,
+          추가 옵션 등에 따라 달라질 수 있습니다.
+          무료견적 상담을 통해 확인해 주세요.
         </div>
 
       </details>
 
-
       <details>
 
         <summary>
-          아파트 입주 전에 설치할 수 있나요?
+          무료시공과 무료설치가 가능한가요?
         </summary>
 
         <div class="faq-answer">
-          입주 예정일과 현장 출입 가능 일정,
-          다른 인테리어 공사 일정을 확인하여
-          설치 일정을 협의할 수 있습니다.
+          H컴퍼니하우스는 공장직영 맞춤 제작과
+          무료시공 및 무료설치를 안내하고 있습니다.
+          세부 적용 조건은 견적 상담 시 확인해 주세요.
         </div>
 
       </details>
 
-
       <details>
 
         <summary>
-          설치 이후 A/S 상담도 가능한가요?
-        </summary>
-
-        <div class="faq-answer">
-          네. 설치 이후 사용 중 불편 사항이나
-          제품 점검이 필요한 경우
-          전화 또는 카카오톡 공식채널로
-          문의하실 수 있습니다.
-          A/S 적용 범위와 처리 방법은
-          문의 내용을 확인한 후 안내합니다.
-        </div>
-
-      </details>
-
-
-      <details>
-
-        <summary>
-          어느 지역까지 설치 상담이 가능한가요?
+          어느 지역에서 설치 상담이 가능한가요?
         </summary>
 
         <div class="faq-answer">
           대구, 경산, 경주, 구미, 김천,
           현풍, 안동, 포항 지역의
-          시스템행거 드레스룸 맞춤 제작 및
-          설치 상담을 안내합니다.
-          기타 지역은 별도 상담을 통해
-          확인해 주세요.
+          시스템행거 드레스룸 설치 상담을
+          안내하고 있습니다.
         </div>
 
       </details>
 
-
       <details>
 
         <summary>
-          무료견적은 어떻게 신청하나요?
+          설치 이후 사후 A/S 상담도 가능한가요?
         </summary>
 
         <div class="faq-answer">
-          홈페이지의 무료견적 양식에서
-          설치 구조와 치수, 프레임 색상,
-          추가 옵션 및 설치 지역을 선택해 주세요.
-          견적내용 복사 버튼을 누른 후
-          카카오톡 1:1 공식채널에
-          붙여 넣어 전송하시면 됩니다.
+          설치 이후 사용 중 궁금하신 사항이나
+          점검이 필요한 부분은
+          카카오톡 1:1 공식채널 또는
+          전화로 상담하실 수 있습니다.
         </div>
 
       </details>
@@ -3726,81 +2987,64 @@ footer{
 
 </section>
 
-
-<section class="closing-section" id="promise">
+<section class="closing-section" id="closing">
 
   <div class="closing-content">
 
-    <h2>
-      가족의 소중한 일상을 담아내는<br>
-      편안하고 아름다운 수납공간
+    <div class="section-label center">
+      H COMPANY HOUSE
+    </div>
+
+    <h2 class="center">
+      고객님의 소중한 보금자리에<br>
+      편리한 생활공간을 만들어 드립니다.
     </h2>
 
+    <div class="short-line"></div>
+
     <p>
-      살다 보면 집 안의 공간도
-      조금씩 달라져야 할 때가 있습니다.
+      집이라는 공간은 하루의 피로를 내려놓고
+      가족과 함께 편안하게 생활하는
+      소중한 장소입니다.
     </p>
 
     <p>
-      처음에는 넉넉하게 느껴졌던 장롱도
-      시간이 지나면서 부족해지고,
-      가족이 늘어나거나 생활 습관이 달라지면
-      새로운 수납공간이 필요해지기도 합니다.
+      매일 사용하는 옷방도
+      우리 가족의 생활 습관에 맞게 구성한다면
+      옷을 정리하고 외출을 준비하는 시간이
+      조금 더 편리해질 수 있습니다.
     </p>
 
     <p>
-      마음에 드는 옷을 가지런히 걸어두고,
-      아끼는 가방과 소품을 정리하면서
-      하루를 조금 더 기분 좋게 시작할 수 있다면
-      그것만으로도 새로운 공간을 마련하는
-      충분한 이유가 되지 않을까요.
+      처음 드레스룸 설치를 알아보시는 고객님,
+      기존 장롱을 대신할 새로운 수납공간을
+      고민하고 계신 고객님 모두
+      부담 없이 상담해 주시기 바랍니다.
     </p>
 
     <div class="closing-point">
 
       <strong>
-        정해진 가구에 생활을 맞추기보다<br>
-        우리의 생활에 공간을 맞추는 일.
+        시스템행거 드레스룸 맞춤제작<br>
+        공장직영점 H컴퍼니하우스
       </strong>
 
       <span>
-        시스템행거 드레스룸 맞춤제작<br>
-        무료시공 · 무료설치 · 사후 A/S 관리
+        무료견적 · 무료시공 · 무료설치<br>
+        사후 A/S 관리
       </span>
 
     </div>
 
     <p>
-      H컴퍼니하우스는 고객님의 보금자리에
-      어울리는 시스템행거 드레스룸을
-      함께 계획하고 맞춤 제작합니다.
+      고객님의 공간과 생활에 필요한 구성을
+      함께 고민하고 상담해 드리겠습니다.
     </p>
 
     <p>
-      대구 시스템행거 설치를 비롯하여
-      경산 드레스룸 맞춤 제작,
-      경주, 구미, 김천, 현풍, 안동, 포항 지역의
-      고객님께도 설치 공간과 생활에 맞는
-      수납 구성을 상담해 드립니다.
-    </p>
-
-    <p>
-      작은 공간이라도 고객님께 필요한
-      수납 기능을 갖추고 편리하게 사용할 수 있도록
-      제작부터 설치 및 사후 관리까지
-      성실하게 안내해 드리겠습니다.
-    </p>
-
-    <p>
-      바쁘신 일상 속에서도 소중한 시간을 내어
+      소중한 시간을 내어
       H컴퍼니하우스 공식 홈페이지를
-      방문해 주셔서 진심으로 감사드립니다.
-    </p>
-
-    <p>
-      고객님의 새로운 보금자리에서
-      가족 모두 건강하시고
-      행복하고 따뜻한 일상이 이어지기를 바랍니다.
+      방문해 주셔서 감사합니다.
     </p>
 
     <div class="closing-signature">
@@ -3817,7 +3061,6 @@ footer{
 
 </main>
 
-
 <footer>
 
   <div class="footer-inner">
@@ -3830,113 +3073,412 @@ footer{
       H컴퍼니하우스 공장직영점
     </div>
 
-    <div class="footer-line"
-         aria-hidden="true"></div>
+    <div class="footer-line"></div>
 
     <address class="footer-info">
 
       사업자등록번호 : 653-47-00212<br>
 
-      전화번호 :
+      특허출원번호 : 제10-2012-0124685호<br>
+
+      대표전화 :
       <a href="tel:01086772998">
         010-8677-2998
       </a><br>
 
       카카오톡 ID : hcompany01<br>
 
-      특허출원번호 : 제10-2012-0124685호
+      <a
+        href="https://pf.kakao.com/_xnxdINX/chat"
+        target="_blank"
+        rel="noopener noreferrer">
+        카카오톡 1:1 공식채널
+      </a>
 
     </address>
+
+    <div class="footer-line"></div>
+
+    <div class="footer-info">
+      Copyright © H COMPANY HOUSE.<br>
+      All Rights Reserved.
+    </div>
 
   </div>
 
 </footer>
-
 
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@type":"FAQPage",
   "@id":"https://hcompanyhouse-dotcom.github.io/#faq",
-  "isPartOf":{
-    "@id":"https://hcompanyhouse-dotcom.github.io/#webpage"
-  },
   "mainEntity":[
     {
       "@type":"Question",
-      "name":"설치 공간의 치수를 몰라도 상담할 수 있나요?",
+      "name":"시스템행거 무료견적은 어떻게 신청하나요?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"네. 설치 예정 공간의 사진과 대략적인 구조만으로도 상담할 수 있습니다. 정확한 제작 치수는 현장 실측을 통해 확인합니다."
+        "text":"홈페이지 무료견적 양식에 설치 구조와 치수, 프레임 색상 및 추가 옵션을 작성한 후 견적내용을 복사하여 카카오톡 1:1 공식채널로 보내주시면 됩니다."
       }
     },
     {
       "@type":"Question",
-      "name":"작은 방에도 시스템행거 설치가 가능한가요?",
+      "name":"정확한 설치 공간 치수를 몰라도 상담할 수 있나요?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"벽면의 길이와 출입문 위치에 따라 1자형 또는 두 벽면을 활용하는 구조 등 공간에 적합한 구성을 상담할 수 있습니다. 실제 설치 가능 여부는 현장 조건을 확인한 후 안내합니다."
+        "text":"네. 설치 예정 공간의 사진과 대략적인 벽면 길이만으로도 초기 상담이 가능합니다. 최종 제작에 필요한 치수는 별도로 확인해야 합니다."
       }
     },
     {
       "@type":"Question",
-      "name":"프레임 색상은 선택할 수 있나요?",
+      "name":"작은 옷방에도 시스템행거 설치가 가능한가요?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"검정, 실버, 화이트 프레임 중 고객님의 드레스룸 분위기와 어울리는 색상을 선택하실 수 있습니다."
+        "text":"공간의 크기와 벽면 구조에 따라 1자형 또는 다양한 맞춤 설치 구성을 상담하실 수 있습니다."
       }
     },
     {
       "@type":"Question",
-      "name":"서랍장과 전신거울도 추가할 수 있나요?",
+      "name":"프레임 색상은 어떤 종류가 있나요?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"기본 3단 선반 외에 3단 서랍장, 5단 아일랜드 서랍장, 전신거울 및 조명 등의 추가 옵션을 선택하여 상담하실 수 있습니다."
+        "text":"블랙, 실버, 화이트 프레임을 선택하실 수 있으며 기존 인테리어와 고객님의 선호에 맞춰 상담해 드립니다."
       }
     },
     {
       "@type":"Question",
-      "name":"시공과 설치 비용은 무료인가요?",
+      "name":"기본 선반 외에 서랍장도 추가할 수 있나요?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"H컴퍼니하우스는 공장직영 맞춤 제작을 바탕으로 무료시공과 무료설치를 진행합니다. 제품 제작 비용과 추가 옵션, 현장 조건에 따른 세부 사항은 견적 상담을 통해 안내합니다."
+        "text":"기본 3단 선반 구성 외에 3단 서랍장, 5단 아일랜드, 전신거울 및 추가 조명을 선택하여 상담하실 수 있습니다."
       }
     },
     {
       "@type":"Question",
-      "name":"아파트 입주 전에 설치할 수 있나요?",
+      "name":"시스템행거 설치 비용은 어떻게 결정되나요?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"입주 예정일과 현장 출입 가능 일정, 다른 인테리어 공사 일정을 확인하여 설치 일정을 협의할 수 있습니다."
+        "text":"설치 공간의 치수와 구조, 프레임 및 선반 구성, 추가 옵션 등에 따라 달라질 수 있습니다. 무료견적 상담을 통해 확인해 주세요."
       }
     },
     {
       "@type":"Question",
-      "name":"설치 이후 A/S 상담도 가능한가요?",
+      "name":"무료시공과 무료설치가 가능한가요?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"네. 설치 이후 사용 중 불편 사항이나 제품 점검이 필요한 경우 전화 또는 카카오톡 공식채널로 문의하실 수 있습니다. A/S 적용 범위와 처리 방법은 문의 내용을 확인한 후 안내합니다."
+        "text":"H컴퍼니하우스는 공장직영 맞춤 제작과 무료시공 및 무료설치를 안내하고 있습니다. 세부 적용 조건은 견적 상담 시 확인해 주세요."
       }
     },
     {
       "@type":"Question",
-      "name":"어느 지역까지 설치 상담이 가능한가요?",
+      "name":"어느 지역에서 설치 상담이 가능한가요?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"대구, 경산, 경주, 구미, 김천, 현풍, 안동, 포항 지역의 시스템행거 드레스룸 맞춤 제작 및 설치 상담을 안내합니다. 기타 지역은 별도 상담을 통해 확인해 주세요."
+        "text":"대구, 경산, 경주, 구미, 김천, 현풍, 안동, 포항 지역의 시스템행거 드레스룸 설치 상담을 안내하고 있습니다."
       }
     },
     {
       "@type":"Question",
-      "name":"무료견적은 어떻게 신청하나요?",
+      "name":"설치 이후 사후 A/S 상담도 가능한가요?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"홈페이지의 무료견적 양식에서 설치 구조와 치수, 프레임 색상, 추가 옵션 및 설치 지역을 선택해 주세요. 견적내용 복사 버튼을 누른 후 카카오톡 1:1 공식채널에 붙여 넣어 전송하시면 됩니다."
+        "text":"설치 이후 사용 중 궁금하신 사항이나 점검이 필요한 부분은 카카오톡 1:1 공식채널 또는 전화로 상담하실 수 있습니다."
       }
     }
   ]
 }
 </script>
 
+<script>
+(function(){
+
+  "use strict";
+
+  const form = document.getElementById("estimateForm");
+  const quoteText = document.getElementById("quoteText");
+  const copyButton = document.getElementById("copyQuote");
+  const copyStatus = document.getElementById("copyStatus");
+
+  const dimensionB = document.getElementById("dimensionB");
+  const dimensionC = document.getElementById("dimensionC");
+
+  const sizeB = document.getElementById("sizeB");
+  const sizeC = document.getElementById("sizeC");
+
+  if(!form || !quoteText || !copyButton || !copyStatus){
+    return;
+  }
+
+  function radioValue(name){
+
+    const selected = form.querySelector(
+      'input[name="' + name + '"]:checked'
+    );
+
+    return selected ? selected.value : "미선택";
+
+  }
+
+  function fieldValue(name){
+
+    const field = form.elements.namedItem(name);
+
+    if(!field){
+      return "";
+    }
+
+    return String(field.value || "").trim();
+
+  }
+
+  function formatDimension(name){
+
+    const value = fieldValue(name);
+
+    if(!value){
+      return "미입력";
+    }
+
+    const number = Number(value);
+
+    if(!Number.isFinite(number) ||
+       number <= 0 ||
+       !Number.isInteger(number)){
+      return "치수 확인 필요";
+    }
+
+    return number + "mm";
+
+  }
+
+  function formatOption(name){
+
+    const value = fieldValue(name);
+
+    if(!value || value === "0"){
+      return "선택 안 함";
+    }
+
+    if(value === "상담"){
+      return "별도 상담";
+    }
+
+    return value + "개";
+
+  }
+
+  function updateDimensions(){
+
+    const layout = radioValue("layout");
+
+    const hideB = layout === "1자형";
+
+    const hideC =
+      layout === "1자형" ||
+      layout === "ㄱ자형" ||
+      layout === "ㄴ자형";
+
+    if(dimensionB && sizeB){
+
+      dimensionB.hidden = hideB;
+      sizeB.disabled = hideB;
+
+    }
+
+    if(dimensionC && sizeC){
+
+      dimensionC.hidden = hideC;
+      sizeC.disabled = hideC;
+
+    }
+
+  }
+
+  function buildQuote(){
+
+    const layout = radioValue("layout");
+
+    const lines = [
+
+      "H컴퍼니하우스 무료견적 상담",
+      "",
+      "안녕하세요.",
+      "시스템행거 드레스룸 무료견적을 요청합니다.",
+      "",
+      "1. 주거 형태: " + radioValue("house"),
+      "",
+      "2. 설치 구조: " + layout,
+      "",
+      "3. 설치 공간 치수",
+      "- A 벽면: " + formatDimension("sizeA")
+
+    ];
+
+    if(layout !== "1자형"){
+
+      lines.push(
+        "- B 벽면: " + formatDimension("sizeB")
+      );
+
+    }
+
+    if(layout === "ㄷ자형" || layout === "미선택"){
+
+      lines.push(
+        "- C 벽면: " + formatDimension("sizeC")
+      );
+
+    }
+
+    lines.push(
+
+      "- 천장 높이: " + formatDimension("sizeHeight"),
+      "",
+      "4. 프레임 색상: " + radioValue("frame"),
+      "",
+      "5. 기본 선반: 기본 3단 선반",
+      "",
+      "6. 추가 옵션",
+      "- 3단 서랍장: " + formatOption("drawer"),
+      "- 5단 아일랜드: " + formatOption("island"),
+      "- 전신거울: " + formatOption("mirror"),
+      "- 추가 조명: " + formatOption("lighting"),
+      "",
+      "7. 설치 지역: " + (fieldValue("region") || "미선택"),
+      "",
+      "8. 기타 요청사항",
+      fieldValue("memo") || "없음",
+      "",
+      "무료견적 상담 부탁드립니다.",
+      "감사합니다."
+
+    );
+
+    return lines.join("\n");
+
+  }
+
+  function updateQuote(){
+
+    updateDimensions();
+
+    quoteText.value = buildQuote();
+
+    copyStatus.textContent = "";
+
+  }
+
+  function fallbackCopy(){
+
+    quoteText.focus();
+
+    quoteText.select();
+
+    quoteText.setSelectionRange(
+      0,
+      quoteText.value.length
+    );
+
+    try{
+
+      return document.execCommand("copy");
+
+    }catch(error){
+
+      return false;
+
+    }
+
+  }
+
+  async function copyQuote(){
+
+    updateQuote();
+
+    if(!form.reportValidity()){
+      return;
+    }
+
+    const text = quoteText.value;
+
+    let copied = false;
+
+    if(
+      navigator.clipboard &&
+      typeof navigator.clipboard.writeText === "function" &&
+      window.isSecureContext
+    ){
+
+      try{
+
+        await navigator.clipboard.writeText(text);
+
+        copied = true;
+
+      }catch(error){
+
+        copied = fallbackCopy();
+
+      }
+
+    }else{
+
+      copied = fallbackCopy();
+
+    }
+
+    if(copied){
+
+      copyStatus.textContent =
+        "견적내용이 복사되었습니다. 카카오톡 1:1 공식채널에 붙여넣고 전송해 주세요.";
+
+    }else{
+
+      quoteText.focus();
+
+      quoteText.select();
+
+      quoteText.setSelectionRange(
+        0,
+        quoteText.value.length
+      );
+
+      copyStatus.textContent =
+        "자동 복사가 지원되지 않습니다. 선택된 견적내용을 직접 복사해 주세요.";
+
+    }
+
+  }
+
+  form.addEventListener("input",updateQuote);
+
+  form.addEventListener("change",updateQuote);
+
+  form.addEventListener("submit",function(event){
+
+    event.preventDefault();
+
+  });
+
+  copyButton.addEventListener("click",copyQuote);
+
+  updateQuote();
+
+})();
+</script>
+
 </body>
 </html>
+
+
+
+
+  
+
+
+
+
+
+
+  
